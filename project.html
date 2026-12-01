@@ -1,186 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simone Fiumi — Portfolio</title>
-    <meta name="author" content="Simone Fiumi">
-    <meta name="description" content="Selected projects by Simone Fiumi: AI phone receptionist, bank reconciliation app, NetaWebs website, Riva demo and more.">
-    <meta property="og:title" content="Simone Fiumi — Portfolio">
-    <meta property="og:description" content="Selected projects by Simone Fiumi: AI phone receptionist, bank reconciliation app, NetaWebs website, Riva demo and more.">
-    <meta property="og:type" content="website">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27%23fff%27 font-family=%27Georgia,serif%27%3Esf%3C/text%3E%3C/svg%3E" />
-
-    <!-- stylesheet -->
-    <link rel="stylesheet" href="css/styles.css" />
-
-    <!-- greensock -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"></script>
-    <!-- locomotive-scroll -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.2.5/dist/locomotive-scroll.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.2.5/dist/locomotive-scroll.min.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Simone Fiumi">
+  <meta name="description" content="A voice assistant that answers the phone for restaurants in real time. It’s built with the OpenAI API and Twilio.">
+  <title>AI Phone Receptionist — Simone Fiumi</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/project.css">
 </head>
-
-<body id="js-scroll">
-    <div class="wrapper">
-
-        <!-- menu -->
-        <nav class="menu">
-            <div class="menu__logo">
-                <a href="index.html">sf</a>
-            </div>
-            <div class="menu__items">
-                <div class="menu__items-link"><a href="index.html">Projects</a></div>
-                <div class="menu__items-link"><a href="about.html">About</a></div>
-                <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" target="_blank" rel="noopener">CV</a></div>
-            </div>
-        </nav>
-
-        <!-- project section -->
-        <div class="project__container" data-scroll-section>
-
-            <div class="project__container-title" data-scroll>
-                <h1 class="anime-js-title"></h1>
-            </div>
-            <div class="project__container-subtitle" data-scroll>
-                <p></p>
-            </div>
-
-            <div class="project__container-images">
-                <div class="project__image project__image-one project__panel" data-scroll data-scroll-speed="1"></div>
-                <div class="project__image project__image-two project__panel" data-scroll data-scroll-speed="4"></div>
-                <div class="project__image project__image-three project__panel" data-scroll data-scroll-speed="2"></div>
-                <div class="project__image project__image-four project__panel" data-scroll data-scroll-speed="4"></div>
-            </div>
-
-            <div class="project-next-link" data-scroll>
-                <a href="project.html" id="next-link">Next</a>
-            </div>
-
+<body class="project-page">
+  <div class="wrapper">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="menu" aria-label="Main navigation">
+      <a class="menu__logo" href="index.html" aria-label="Simone Fiumi, home">sf<span>.</span></a>
+      <div class="menu__items">
+        <a href="index.html#projects">Projects</a>
+        <a href="about.html">About</a>
+        <a href="Simone_Fiumi_CV.pdf" download>CV</a>
+      </div>
+    </nav>
+    <main id="main" class="project__container">
+      <header class="project__container-title">
+        <h1>AI Phone <em>Receptionist</em></h1>
+        <p class="project__container-subtitle">Real-time voice assistant for restaurants · <span class="project-period">Jul–Aug 2026</span></p>
+      </header>
+      <div class="project-story">
+        <div class="project__container-images">
+          <div class="project__image project__image--screen">
+            <img src="images/ai-phone.jpg" alt="The Italian demo’s black-and-white homepage, with two outstretched hands above the headline." width="1440" height="900">
+          </div>
         </div>
-    </div>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
-    <script>
-        // project content
-        var PROJECTS = [
-            {
-                slug: "ai-receptionist",
-                title: "AI Phone Receptionist",
-                subtitle: "Real-time voice assistant for restaurants · Jul–Aug 2026",
-                gradient: "g1",
-                overview: "A real-time AI voice assistant that answers the phone for restaurants, built with the OpenAI API and Twilio.",
-                role: "Co-rebuilt the assistant at NetaWebs, with live interruption handling so callers can talk over it naturally. Worked on cost per call and response quality.",
-                stack: ["OpenAI API", "Twilio", "Vercel"],
-                links: [["Live demo page (in Italian)", "https://aibotcall.vercel.app"]]
-            },
-            {
-                slug: "bank-reconciliation",
-                title: "Bank Reconciliation App",
-                subtitle: "Web app for an accounting firm · Apr–May 2026",
-                gradient: "g2",
-                overview: "A web app that supports an accounting firm with bank reconciliation.",
-                role: "Designed and built it from scratch at NetaWebs, and delivered it to the client.",
-                stack: ["Web app", "SQL (Supabase/PostgreSQL)"],
-                links: []
-            },
-            {
-                slug: "netawebs-website",
-                title: "NetaWebs Website",
-                subtitle: "Company website · NetaWebs",
-                gradient: "g3",
-                overview: "The new company website of NetaWebs, the IT company I co-founded in Venice/Mestre.",
-                role: "Built the site, including an animated Rubik's-cube element, and wrote the site and service copy.",
-                stack: ["HTML/CSS", "JavaScript", "Vercel"],
-                links: [["netawebs.net", "https://netawebs.net"]]
-            },
-            {
-                slug: "riva",
-                title: "Riva",
-                subtitle: "Property-management demo app · Jul 2026",
-                gradient: "g4",
-                overview: "A property-management demo app for apartments and holiday rentals.",
-                role: "Built the demo at NetaWebs in July 2026.",
-                stack: ["Web app", "Vercel"],
-                links: [["Open the demo (in Italian)", "https://riva-demo-sigma.vercel.app"]]
-            },
-            {
-                slug: "construction-app",
-                title: "Construction-Site App",
-                subtitle: "Hosting & maintenance · NetaWebs",
-                gradient: "g5",
-                overview: "A construction-site management app built for one of our clients.",
-                role: "I manage the hosting, access and ongoing maintenance of the app for the client.",
-                stack: ["Hosting", "Access management", "Maintenance"],
-                links: []
-            }
-        ];
-
-        function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
-
-        var slug = new URLSearchParams(location.search).get("p");
-        var idx = PROJECTS.findIndex(function (p) { return p.slug === slug; });
-        if (idx < 0) idx = 0;
-        var P = PROJECTS[idx];
-        var NEXT = PROJECTS[(idx + 1) % PROJECTS.length];
-
-        document.title = P.title + " — Simone Fiumi";
-        document.querySelector(".anime-js-title").textContent = P.title;
-        document.querySelector(".project__container-subtitle p").textContent = P.subtitle;
-        document.getElementById("next-link").href = "project.html?p=" + NEXT.slug;
-
-        var links = P.links.length
-            ? "<ul>" + P.links.map(function (l) { return '<li><a href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + ' ↗</a></li>'; }).join("") + "</ul>"
-            : "<p>Client work, so there's no public link. Happy to tell you more in person.</p>";
-        var panels = [
-            ["Overview", "<p>" + esc(P.overview) + "</p>"],
-            ["My role", "<p>" + esc(P.role) + "</p>"],
-            ["Built with", "<ul>" + P.stack.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>"],
-            [P.links.length ? "Links" : "Access", links]
-        ];
-        document.querySelectorAll(".project__panel").forEach(function (el, i) {
-            el.classList.add("project__panel--" + P.gradient);
-            el.innerHTML = "<h3>" + panels[i][0] + "</h3>" + panels[i][1];
-        });
-    </script>
-    <script>
-        // smooth scroll 
-        const scroll = new LocomotiveScroll({
-            el: document.querySelector('#js-scroll'),
-            smooth: true,
-            smoothMobile: true,
-            inertia: 0.75
-        });
-
-        // project title animation 
-        var textWrapper = document.querySelector('.anime-js-title');
-        textWrapper.innerHTML = textWrapper.textContent.split(" ").map(function (w) { return '<span class="word">' + w.replace(/\S/g, "<span class='letter'>$&</span>") + "</span>"; }).join(" ");
-
-        anime.timeline()
-            .add({
-                targets: '.anime-js-title .letter',
-                translateY: [60, 0],
-                translateZ: 0,
-                opacity: [0, 1],
-                easing: "easeOutExpo",
-                duration: 1200,
-                delay: (el, i) => 600 + 30 * i
-            });
-
-        // project subtitle animation 
-        TweenMax.from(".project__container-subtitle", 2, {
-            y: 10,
-            opacity: 0,
-            ease: Expo.easeInOut
-        });
-
-        // project image fade 
-        TweenMax.from(".project__image-one", 2, {
-            opacity: 0,
-            ease: Expo.easeInOut
-        });
-    </script>
+        <div class="project-details">
+          <section>
+            <h2>Overview</h2>
+            <p>A voice assistant that answers the phone for restaurants in real time. It’s built with the OpenAI API and Twilio.</p>
+          </section>
+          <section>
+            <h2>My role</h2>
+            <p>I helped rebuild it at NetaWebs. It keeps up when a caller interrupts. I also worked on keeping the cost per call down and making the replies sound more natural.</p>
+          </section>
+          <section>
+            <h2>Stack</h2>
+            <ul class="project-stack" role="list">
+                  <li>OpenAI API</li>
+                  <li>Twilio</li>
+                  <li>Vercel</li>
+            </ul>
+          </section>
+          <a class="project-action" href="https://aibotcall.vercel.app">Live demo (in Italian)</a>
+        </div>
+      </div>
+      <footer class="project-next-link">
+        <a href="bank-reconciliation.html">
+          <span>Next project</span>
+          <strong>Bank Reconciliation App</strong>
+        </a>
+      </footer>
+    </main>
+  </div>
 </body>
-
 </html>

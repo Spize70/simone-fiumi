@@ -1,96 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Simone Fiumi — Portfolio</title>
-    <meta name="author" content="Simone Fiumi">
-    <meta name="description" content="Portfolio of Simone Fiumi, co-founder and software developer at NetaWebs, based in Chioggia, Italy.">
-    <meta property="og:title" content="Simone Fiumi — Portfolio">
-    <meta property="og:description" content="Portfolio of Simone Fiumi, co-founder and software developer at NetaWebs, based in Chioggia, Italy.">
-    <meta property="og:type" content="website">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27%23fff%27 font-family=%27Georgia,serif%27%3Esf%3C/text%3E%3C/svg%3E" />
-
-    <!-- stylesheet -->
-    <link rel="stylesheet" href="css/styles.css" />
-
-    <!-- greensock -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f24">
+  <meta name="author" content="Simone Fiumi">
+  <meta name="description" content="Selected websites, web apps and AI projects by Simone Fiumi, a software developer based in Chioggia, Italy.">
+  <title>Simone Fiumi — Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/horizontal-scroll.js" defer></script>
 </head>
-
 <body class="home">
-    <div class="wrapper">
+  <div class="wrapper">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="menu" aria-label="Main navigation">
+      <a class="menu__logo" href="index.html" aria-label="Simone Fiumi, home">sf<span>.</span></a>
+      <div class="menu__items">
+        <a href="#projects" aria-current="location">Projects</a>
+        <a href="about.html">About</a>
+        <a href="Simone_Fiumi_CV.pdf" download>CV</a>
+      </div>
+    </nav>
 
-        <!-- menu -->
-        <nav class="menu">
-            <div class="menu__logo">
-                <a href="index.html">sf</a>
-            </div>
-            <div class="menu__items">
-                <div class="menu__items-link active"><a href="index.html">Projects</a></div>
-                <div class="menu__items-link"><a href="about.html">About</a></div>
-                <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" target="_blank" rel="noopener">CV</a></div>
-            </div>
-        </nav>
-
-        <!-- horizontal scroll items -->
-        <div class="container">
-            <div class="container__item container__item-header">
-                <h1>Simone Fiumi<span>Portfolio</span></h1>
-            </div>
-
-            <div class="container__item container__item-1">
-                <span class="container__item-num">01</span>
-                <h1 class="container__item-title">
-                    <a href="project.html?p=ai-receptionist">AI Phone Receptionist</a>
-                    <small>Real-time voice assistant · 2026</small>
-                </h1>
-            </div>
-            <div class="container__item container__item-2">
-                <span class="container__item-num">02</span>
-                <h1 class="container__item-title">
-                    <a href="project.html?p=bank-reconciliation">Bank Reconciliation App</a>
-                    <small>Web app for an accounting firm · 2026</small>
-                </h1>
-            </div>
-            <div class="container__item container__item-3">
-                <span class="container__item-num">03</span>
-                <h1 class="container__item-title">
-                    <a href="project.html?p=netawebs-website">NetaWebs Website</a>
-                    <small>Company website</small>
-                </h1>
-            </div>
-            <div class="container__item container__item-4">
-                <span class="container__item-num">04</span>
-                <h1 class="container__item-title">
-                    <a href="project.html?p=riva">Riva</a>
-                    <small>Property-management demo · 2026</small>
-                </h1>
-            </div>
-            <div class="container__item container__item-5">
-                <span class="container__item-num">05</span>
-                <h1 class="container__item-title">
-                    <a href="project.html?p=construction-app">Construction-Site App</a>
-                    <small>Hosting &amp; maintenance</small>
-                </h1>
-            </div>
+    <main id="main">
+      <header class="container__item-header">
+        <div class="hero-copy">
+          <h1><span>Simone Fiumi</span><em>Portfolio</em></h1>
+          <p>Software developer <span aria-hidden="true">/</span> Chioggia, Italy</p>
         </div>
+        <img class="hero-art" src="images/hero.webp" alt="" fetchpriority="high">
+      </header>
 
-    </div>
-
-    <!-- script -->
-    <script src="js/horizontal-scroll.js"></script>
-    <script>
-        var blocks = document.getElementsByClassName("container__item");
-        var container = document.getElementsByClassName("container");
-        var hs = new HorizontalScroll.default({
-            blocks: blocks,
-            container: container,
-            isAnimated: true,
-            springEffect: 0.8,
-        });
-    </script>
+      <section id="projects" aria-labelledby="projects-heading">
+        <header class="projects-heading">
+          <h2 id="projects-heading">Selected projects</h2>
+          <div class="rail-controls" hidden>
+            <button type="button" class="rail-prev" aria-controls="project-list" aria-label="Previous projects" disabled>Prev</button>
+            <span class="rail-divider" aria-hidden="true"></span>
+            <button type="button" class="rail-next" aria-controls="project-list" aria-label="Next projects">Next</button>
+          </div>
+        </header>
+        <ul class="container" id="project-list" tabindex="0" aria-label="Project gallery">
+          <li class="container__item">
+            <a href="project.html">
+              <div class="project-cover cover-phone"><img src="images/ai-phone.jpg" width="1440" height="900" alt=""></div>
+              <h3 class="container__item-title">AI Phone Receptionist</h3>
+              <p>Real-time voice assistant · 2026</p>
+            </a>
+          </li>
+          <li class="container__item">
+            <a href="bank-reconciliation.html">
+              <div class="project-cover cover-abstract"><img src="images/bank.webp" width="1440" height="900" alt=""></div>
+              <h3 class="container__item-title">Bank Reconciliation App</h3>
+              <p>Web app for an accounting firm · 2026</p>
+            </a>
+          </li>
+          <li class="container__item">
+            <a href="netawebs.html">
+              <div class="project-cover cover-neta"><img src="images/netawebs.jpg" width="1440" height="900" alt=""></div>
+              <h3 class="container__item-title">NetaWebs Website</h3>
+              <p>Company website</p>
+            </a>
+          </li>
+          <li class="container__item">
+            <a href="riva.html">
+              <div class="project-cover cover-riva"><img src="images/riva.jpg" width="1440" height="900" alt=""></div>
+              <h3 class="container__item-title">Riva</h3>
+              <p>Property-management demo · 2026</p>
+            </a>
+          </li>
+          <li class="container__item">
+            <a href="construction-site.html">
+              <div class="project-cover cover-abstract"><img class="construction-art" src="images/construction.webp" width="1440" height="900" alt=""></div>
+              <h3 class="container__item-title">Construction-Site App</h3>
+              <p>Hosting &amp; maintenance</p>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="home-footer">
+      <span>Simone Fiumi</span>
+      <a href="mailto:simonrivers1211@gmail.com">simonrivers1211@gmail.com</a>
+    </footer>
+  </div>
 </body>
-
 </html>
