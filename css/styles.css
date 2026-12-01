@@ -1,0 +1,379 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Instrument+Serif&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #000;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+.home {
+    overflow: hidden;
+}
+
+/* menu */
+nav {
+    position: fixed !important;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    z-index: 2;
+}
+
+.menu__logo, .menu__items-link {
+    padding: 40px;
+}
+
+.menu__logo a {
+    color: #fff;
+    font-size: 14px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.menu__items {
+    display: flex;
+}
+
+.menu__items-link a {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.menu__items-link.active a {
+    text-decoration: underline;
+}
+
+/* horizontal scroll items  */
+
+.container {
+    margin-top: 200px;
+    margin-left: 200px;
+}
+
+.container__item {
+    position: relative;
+    width: 540px;
+    height: 360px;
+    margin: 50px 500px 20px 80px;
+}
+
+.container__item-header h1 {
+    position: relative;
+    top: 40px;
+    left: 0;
+    right: 0;
+    width: 600px;
+    height: 360px;
+    font-size: 100px !important;
+}
+
+.container__item h1 {
+    position: absolute;
+    left: 40px;
+    bottom: -40px;
+    color: #fff;
+    font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+    font-weight: lighter;
+    font-size: 64px;
+}
+
+.container__item-title a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.container__item-1 {
+    background: linear-gradient(135deg,#0f2027 0%,#203a43 45%,#2c5364 100%);
+}
+
+.container__item-2 {
+    background: linear-gradient(135deg,#1a0b2e 0%,#4b1d6b 55%,#c2410c 130%);
+}
+
+.container__item-3 {
+    background: linear-gradient(135deg,#071b2e 0%,#0b5d7a 60%,#38bdf8 140%);
+}
+
+.container__item-4 {
+    background: linear-gradient(135deg,#1c1917 0%,#44403c 55%,#a16207 130%);
+}
+
+.container__item-5 {
+    background: linear-gradient(135deg,#0b2b26 0%,#14614f 60%,#86efac 150%);
+}
+
+@media(max-width: 900px) {
+    .container__item {
+        width: 300px;
+        height: 200px;
+        margin: 50px 100px 20px 80px;
+    }
+
+    .container__item-header h1 {
+        font-size: 30px !important;
+        left: -50%;
+    }
+
+    .container__item h1 {
+        font-size: 40px;
+        bottom: -20px;
+    }
+}
+
+/* about page styles */
+
+#js-scroll {
+    height: 200%;
+}
+
+.about__container {
+    width: 50%;
+    margin: 180px 0 100px 100px;
+    padding: 40px;
+    /* border: 1px solid #525252; */
+}
+
+.about__container p {
+    margin: 60px 0;
+    color: #fff;
+    font-size: 46px;
+    font-weight: 400;
+    z-index: 2;
+}
+
+.about__container p span {
+    font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+}
+
+.about__container-contact-link a {
+    color: #fff;
+}
+
+p.about__container-link {
+    font-size: 26px;
+}
+
+.about__container-link a {
+    color: #fff;
+    font-size: 26px;
+}
+
+.cursor-follow {
+    position: absolute;
+    background: radial-gradient(circle at 30% 30%, #38bdf8 0%, #6d28d9 55%, rgba(0,0,0,0) 100%);
+    border-radius: 50%;
+    filter: blur(30px);
+    opacity: .55;
+    width: 300px;
+    height: 400px;
+    z-index: -1;
+ 
+    user-select: none;
+    pointer-events: none;
+    transform: translate(5px, 5px);
+}
+
+@media(max-width: 900px) {
+    .about__container {
+        width: 70%;
+        margin: 140px 0 60px 40px;
+    }
+
+    .cursor-follow {
+        display: none;
+    }
+}
+
+/* project section */
+
+.project__container {
+    width: 70%;
+    margin: 100px auto;
+    /* border: 1px solid #5c5c5c; */
+    color: #fff;
+    padding: 120px 40px;
+    text-align: center;
+}
+
+.project__container-title h1{
+    color: #fff;
+    font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+    font-size: 110px;
+    line-height: 1.05;
+}
+
+.project__container-subtitle {
+    margin: 20px 0;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+}
+
+.project__container-images {
+    position: relative;
+    width: 100%;
+    height: 2000px;
+    padding: 40px 0;
+}
+
+.project__image {
+    width: 600px;
+    height: 500px;
+    margin: 40px auto;
+}
+
+.project__image-one {
+    background: linear-gradient(135deg,#0f2027 0%,#203a43 45%,#2c5364 100%);
+}
+
+.project__image-two {
+    position: relative;
+    top: -100px;
+    left: -260px;
+    background: linear-gradient(135deg,#1a0b2e 0%,#4b1d6b 55%,#c2410c 130%);
+}
+
+.project__image-three {
+    position: relative;
+    left: 300px;
+    background: linear-gradient(135deg,#071b2e 0%,#0b5d7a 60%,#38bdf8 140%);
+}
+
+.project__image-four {
+    position: relative;
+    top: -200px;
+    left: -100px;
+    background: linear-gradient(135deg,#1c1917 0%,#44403c 55%,#a16207 130%);
+}
+
+.project-next-link {
+    position: relative;
+    top: -100px;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-next-link a {
+    color: #fff;
+    text-decoration: none;
+    font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+    font-size: 160px;
+}
+
+.anime-js-title .letter {
+    display: inline-block;
+    line-height: 1em;
+}
+
+@media(max-width: 900px) {
+    .project__container-title h1 {
+        font-size: 40px;
+    }
+
+    .project__container {
+        width: 80%;
+    }
+
+    .project__container-images {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .project__image {
+        width: 90%;
+    }
+
+    .project__image-one, .project__image-two, .project__image-three, .project__image-four {
+        position: relative;
+        top: 0;
+        left: 0;
+    }
+}
+
+/* ---- portfolio additions ---- */
+.container__item-title small {
+    display: block;
+    margin-top: 6px;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: .5px;
+    color: rgba(255,255,255,.7);
+}
+.container__item-num {
+    position: absolute;
+    top: 24px;
+    left: 28px;
+    color: rgba(255,255,255,.65);
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+.container__item-header h1 span {
+    display: block;
+    margin-top: 20px;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: rgba(255,255,255,.65);
+}
+.menu__items-link a:hover, .about__container a:hover { opacity: .7; }
+
+.about__container p.about__container-small {
+    margin: 30px 0;
+    font-size: 24px;
+    line-height: 1.45;
+    color: rgba(255,255,255,.85);
+}
+.about__container-small b { font-weight: 500; color: #fff; }
+.about__container-small a { color: #fff; }
+
+.project__container-subtitle a { color: #fff; }
+.project__panel {
+    padding: 40px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: #fff;
+}
+.project__panel h3 {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: rgba(255,255,255,.6);
+    margin-bottom: 14px;
+}
+.project__panel p, .project__panel li {
+    font-size: 24px;
+    line-height: 1.4;
+    font-weight: 400;
+}
+.project__panel ul { list-style: none; }
+.project__panel li { margin: 6px 0; }
+.project__panel a { color: #fff; }
+.project__panel--g1 { background: linear-gradient(135deg,#0f2027 0%,#203a43 45%,#2c5364 100%); }
+.project__panel--g2 { background: linear-gradient(135deg,#1a0b2e 0%,#4b1d6b 55%,#c2410c 130%); }
+.project__panel--g3 { background: linear-gradient(135deg,#071b2e 0%,#0b5d7a 60%,#38bdf8 140%); }
+.project__panel--g4 { background: linear-gradient(135deg,#1c1917 0%,#44403c 55%,#a16207 130%); }
+.project__panel--g5 { background: linear-gradient(135deg,#0b2b26 0%,#14614f 60%,#86efac 150%); }
+
+@media(max-width: 900px) {
+    .project__panel { padding: 24px; height: auto; min-height: 260px; }
+    .project__panel p, .project__panel li { font-size: 20px; }
+    .project__container-images { height: auto; }
+    .project-next-link a { font-size: 80px; }
+    .about__container p { font-size: 30px; }
+    .about__container p.about__container-small { font-size: 20px; }
+}
+
+.anime-js-title .word { display: inline-block; white-space: nowrap; }

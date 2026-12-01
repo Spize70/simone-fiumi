@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simone Fiumi | Software Developer &amp; Aerospace Engineering Student</title>
+    <meta name="author" content="Simone Fiumi">
+    <meta name="description" content="Portfolio of Simone Fiumi: co-founder and software developer at NetaWebs, Aerospace Engineering student at the University of Padova.">
+    <meta property="og:title" content="Simone Fiumi | Software Developer &amp; Aerospace Engineering Student">
+    <meta property="og:description" content="Portfolio of Simone Fiumi: co-founder and software developer at NetaWebs, Aerospace Engineering student at the University of Padova.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27%23fff%27 font-family=%27Georgia,serif%27%3Esf%3C/text%3E%3C/svg%3E" />
+
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- greensock -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"></script>
+</head>
+
+<body class="home">
+    <div class="wrapper">
+
+        <!-- menu -->
+        <nav class="menu">
+            <div class="menu__logo">
+                <a href="index.html">sf</a>
+            </div>
+            <div class="menu__items">
+                <div class="menu__items-link active"><a href="index.html">Projects</a></div>
+                <div class="menu__items-link"><a href="about.html">About</a></div>
+                <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" target="_blank" rel="noopener">CV</a></div>
+            </div>
+        </nav>
+
+        <!-- horizontal scroll items -->
+        <div class="container">
+            <div class="container__item container__item-header">
+                <h1>Simone Fiumi, <br> Software &amp; Aerospace<span>Co-founder of NetaWebs · Aerospace Engineering student at the University of Padova · Chioggia, Italy</span></h1>
+            </div>
+
+            <div class="container__item container__item-1">
+                <span class="container__item-num">01</span>
+                <h1 class="container__item-title">
+                    <a href="project.html?p=ai-receptionist">AI Phone Receptionist</a>
+                    <small>Real-time voice assistant · 2026</small>
+                </h1>
+            </div>
+            <div class="container__item container__item-2">
+                <span class="container__item-num">02</span>
+                <h1 class="container__item-title">
+                    <a href="project.html?p=bank-reconciliation">Bank Reconciliation App</a>
+                    <small>Web app for an accounting firm · 2026</small>
+                </h1>
+            </div>
+            <div class="container__item container__item-3">
+                <span class="container__item-num">03</span>
+                <h1 class="container__item-title">
+                    <a href="project.html?p=netawebs-website">NetaWebs Website</a>
+                    <small>Company website</small>
+                </h1>
+            </div>
+            <div class="container__item container__item-4">
+                <span class="container__item-num">04</span>
+                <h1 class="container__item-title">
+                    <a href="project.html?p=riva">Riva</a>
+                    <small>Property-management demo · 2026</small>
+                </h1>
+            </div>
+            <div class="container__item container__item-5">
+                <span class="container__item-num">05</span>
+                <h1 class="container__item-title">
+                    <a href="project.html?p=construction-app">Construction-Site App</a>
+                    <small>Hosting &amp; maintenance</small>
+                </h1>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- script -->
+    <script src="js/horizontal-scroll.js"></script>
+    <script>
+        var blocks = document.getElementsByClassName("container__item");
+        var container = document.getElementsByClassName("container");
+        var hs = new HorizontalScroll.default({
+            blocks: blocks,
+            container: container,
+            isAnimated: true,
+            springEffect: 0.8,
+        });
+    </script>
+</body>
+
+</html>

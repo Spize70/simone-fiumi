@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Simone Fiumi</title>
+    <meta name="author" content="Simone Fiumi">
+    <meta name="description" content="About Simone Fiumi: software developer, co-founder of NetaWebs and Aerospace Engineering student at the University of Padova.">
+    <meta property="og:title" content="About | Simone Fiumi">
+    <meta property="og:description" content="About Simone Fiumi: software developer, co-founder of NetaWebs and Aerospace Engineering student at the University of Padova.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27%23fff%27 font-family=%27Georgia,serif%27%3Esf%3C/text%3E%3C/svg%3E" />
+
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- greensock -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"></script>
+
+    <!-- locomotive-scroll -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.2.5/dist/locomotive-scroll.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.2.5/dist/locomotive-scroll.min.js"></script>
+</head>
+
+<body id="js-scroll">
+    <div class="wrapper">
+
+        <!-- menu -->
+        <nav class="menu">
+            <div class="menu__logo">
+                <a href="index.html">sf</a>
+            </div>
+            <div class="menu__items">
+                <div class="menu__items-link"><a href="index.html">Projects</a></div>
+                <div class="menu__items-link active"><a href="about.html">About</a></div>
+                <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" target="_blank" rel="noopener">CV</a></div>
+            </div>
+        </nav>
+
+        <!-- about-section -->
+        <div class="about__container" data-scroll-section>
+            <p class="about__container-data" data-scroll>Hi! I'm <span>Simone Fiumi</span>, a software developer and first-year aerospace engineering student, based in <span>Chioggia,</span> Italy.</p>
+
+            <p data-scroll>I co-founded <span>NetaWebs</span>, a small IT company in Venice/Mestre, where I build web apps, websites and AI-powered tools.</p>
+
+            <p class="about__container-small" data-scroll><b>Studying.</b> B.Sc. in Aerospace Engineering at the Università degli Studi di Padova (2026 – present).</p>
+
+            <p class="about__container-small" data-scroll><b>Working.</b> Co-founder &amp; Software Developer at NetaWebs since November 2025. I also write technical proposals, specifications and client communication in Italian.</p>
+
+            <p class="about__container-small" data-scroll><b>Skills.</b> Python, JavaScript/TypeScript, HTML/CSS, React/Next.js, SQL (Supabase/PostgreSQL), Git/GitHub, Vercel, OpenAI API, Twilio, prompt engineering, AI evaluation, CAD/3D modeling and 3D printing, technical writing.</p>
+
+            <p class="about__container-small" data-scroll><b>Languages.</b> Italian (native), English (B2, upper-intermediate).</p>
+
+            <p class="about__container-small" data-scroll><b>Off the clock.</b> Violin and calisthenics.</p>
+
+            <p data-scroll>If you have any questions or would like to have a chat, don't hesitate to <span
+                    class="about__container-contact-link"><a href="mailto:simonrivers1211@gmail.com">get
+                        in touch.</a></span></p>
+
+            <p class="about__container-link" data-scroll><a href="mailto:simonrivers1211@gmail.com">simonrivers1211@gmail.com</a> ·
+                <a href="https://www.linkedin.com/in/simone-fiumi-ab0063344/" target="_blank" rel="noopener">LinkedIn</a> ·
+                <a href="Simone_Fiumi_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></p>
+        </div>
+
+        <div class="cursor-follow"></div>
+    </div>
+    <script>
+        // smooth scroll 
+        const scroll = new LocomotiveScroll({
+            el: document.querySelector('#js-scroll'),
+            smooth: true,
+            smoothMobile: true,
+            inertia: 0.75
+        });
+
+        // div following mouse 
+        TweenMax.from(".cursor-follow", 2, {
+            delay: 1,
+            opacity: 0
+        });
+
+        follower = document.querySelector('.cursor-follow');
+
+        posX = 0;
+        posY = 0;
+        mouseX = 0;
+        mouseY = 0;
+
+        TweenMax.to({}, 0.016, {
+            repeat: -1,
+            onRepeat: function () {
+                posX += (mouseX - posX) / 9;
+                posY += (mouseY - posY) / 9;
+
+                TweenMax.set(follower, {
+                    css: {
+                        left: posX - 40,
+                        top: posY - 40,
+                    }
+                });
+            }
+        });
+
+        document.addEventListener("mousemove", function (e) {
+            mouseX = e.pageX;
+            mouseY = e.pageY;
+        });
+    </script>
+</body>
+
+</html>
