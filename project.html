@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project | Simone Fiumi</title>
+    <title>Simone Fiumi — Portfolio</title>
     <meta name="author" content="Simone Fiumi">
     <meta name="description" content="Selected projects by Simone Fiumi: AI phone receptionist, bank reconciliation app, NetaWebs website, Riva demo and more.">
-    <meta property="og:title" content="Project | Simone Fiumi">
+    <meta property="og:title" content="Simone Fiumi — Portfolio">
     <meta property="og:description" content="Selected projects by Simone Fiumi: AI phone receptionist, bank reconciliation app, NetaWebs website, Riva demo and more.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27%23fff%27 font-family=%27Georgia,serif%27%3Esf%3C/text%3E%3C/svg%3E" />
@@ -125,7 +125,7 @@
         var P = PROJECTS[idx];
         var NEXT = PROJECTS[(idx + 1) % PROJECTS.length];
 
-        document.title = P.title + " | Simone Fiumi";
+        document.title = P.title + " — Simone Fiumi";
         document.querySelector(".anime-js-title").textContent = P.title;
         document.querySelector(".project__container-subtitle p").textContent = P.subtitle;
         document.getElementById("next-link").href = "project.html?p=" + NEXT.slug;
