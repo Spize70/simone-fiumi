@@ -128,6 +128,43 @@
 .about-contact__links a { color: var(--ink); }
 .about-contact a:hover { color: var(--accent); }
 
+
+.about-certs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  max-width: 37em;
+}
+
+.about-certs li {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+}
+
+.about-certs__title {
+  font-size: clamp(1.125rem, 1.5vw, 1.5rem);
+  line-height: 1.35;
+}
+
+.about-certs__meta {
+  color: var(--muted);
+  font-size: .9375rem;
+  line-height: 1.4;
+}
+
+.about-certs a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .23em;
+}
+
+.about-certs a:hover { color: var(--accent); }
+
 @media (max-width: 48rem) {
   .about-intro {
     grid-template-columns: 1fr;
