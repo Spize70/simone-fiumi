@@ -1,0 +1,63 @@
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+}
+
+.page-dissolve {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1000;
+    view-transition-name: dissolve-band;
+}
+
+::view-transition-group(root),
+::view-transition-old(root),
+::view-transition-group(dissolve-band),
+::view-transition-new(dissolve-band) {
+    animation: none;
+    mix-blend-mode: normal;
+}
+
+:root { --dissolve-texture: url(../images/dissolve-glyphs.svg) repeat left top / 256px 256px; }
+
+::view-transition-group(dissolve-band) {
+    z-index: 1;
+    background: var(--dissolve-texture);
+    clip-path: var(--dissolve-cells, inset(100%));
+}
+
+.page-dissolve.fallback::after {
+    background: var(--dissolve-texture);
+    clip-path: var(--dissolve-cells, inset(100%));
+}
+
+.page-dissolve.fallback::before,
+.page-dissolve.fallback::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.page-dissolve.fallback::before {
+    background: #000;
+    clip-path: inset(0 0 max(0%, calc(100% - var(--dissolve-edge, 0%))));
+}
+
+::view-transition-new(root) {
+    animation: dissolve-reveal 800ms linear both;
+    mix-blend-mode: normal;
+}
+
+/* The band travels from -25% to 125%; its centre crosses the screen
+   between one sixth and five sixths of the animation. */
+@keyframes dissolve-reveal {
+    0%, 16.6667% { clip-path: inset(0 0 100%); }
+    83.3333%, 100% { clip-path: inset(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ::view-transition-new(root) { animation: none; }
+    .page-dissolve { display: none; }
+}

@@ -221,7 +221,8 @@
     max-width: 45ch;
     margin-left: auto;
     text-align: right;
-    font: 400 clamp(16px, 1.25vw, 19px)/1.5 "Neue Montreal", Arial, sans-serif;
+    font-size: clamp(16px, 1.25vw, 19px);
+    line-height: 1.5;
 }
 .skill-gallery {
     margin-top: clamp(36px, 4.5vw, 72px);
@@ -295,11 +296,14 @@
 .skill-caption h2 {
     margin: 0 0 .65rem;
     color: #b8b8b8;
-    font: 500 14px/1.35 "Neue Montreal", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.35;
 }
 
 .skill-caption p {
-    font: 400 clamp(16px, 1.25vw, 18px)/1.55 "Neue Montreal", Arial, sans-serif;
+    font-size: clamp(16px, 1.25vw, 18px);
+    line-height: 1.55;
     text-wrap: pretty;
 }
 
@@ -330,4 +334,19 @@
 
 @media (prefers-reduced-motion: reduce) {
     .skill-art .project__image { inset: 0; height: 100%; }
+}
+
+.project-screenshot {
+    position: relative;
+}
+
+.image-mosaic {
+    position: absolute;
+    z-index: 1;
+    display: block;
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .image-mosaic { display: none; }
 }

@@ -1,0 +1,31 @@
+.copy-filter-definitions {
+    position: absolute;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+}
+
+.copy-ink-runs { display: contents; }
+.copy-ink-line, .copy-ink-blur { display: inline-block; }
+
+@media screen and (prefers-reduced-motion: no-preference) {
+    .copy-ink-line {
+        -webkit-filter: url("#copy-ink-threshold") blur(.4px);
+        filter: url("#copy-ink-threshold") blur(.4px);
+    }
+    .copy-ink-blur { animation: ink-sharpen 1.5s cubic-bezier(.165,.84,.44,1) var(--ink-delay, 0ms) backwards; }
+    @keyframes ink-sharpen {
+        from { filter: blur(.35em); }
+        to { filter: blur(0); }
+    }
+    /* WebKit can cache a thresholded SVG frame while its children animate. */
+    @supports (font: -apple-system-body) {
+        .copy-ink-line { -webkit-filter: none; filter: none; }
+        .copy-ink-blur { animation-name: ink-sharpen-webkit; }
+        @keyframes ink-sharpen-webkit {
+            from { opacity: 0; filter: blur(.35em); }
+            65% { opacity: .96; filter: none; }
+            to { opacity: 1; filter: none; }
+        }
+    }
+}
