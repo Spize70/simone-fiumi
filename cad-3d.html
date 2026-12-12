@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAD &amp; 3D Modelling — Simone Fiumi</title>
+    <meta name="author" content="Simone Fiumi">
+    <meta name="description" content="I use CAD to model simple parts, adjust their dimensions and prepare them for 3D printing.">
+
+    <link rel="stylesheet" href="css/styles.css?v=mobile-rail" />
+
+    <script src="vendor/TweenMax.min.js"></script>
+    <link rel="stylesheet" href="vendor/locomotive-scroll.min.css">
+    <script src="vendor/locomotive-scroll.min.js"></script>
+    <link rel="stylesheet" href="css/project.css?v=mobile-layout">
+</head>
+
+<body id="js-scroll" class="project-page skill-page">
+    <div class="wrapper">
+
+        <!-- menu -->
+        <a class="skip-link" href="#main">Skip to content</a>
+        <nav class="menu" aria-label="Main navigation">
+            <div class="menu__logo">
+                <a href="index.html" aria-label="Simone Fiumi, home">SF</a>
+            </div>
+            <div class="menu__items">
+                <div class="menu__items-link"><a href="about.html">About</a></div>
+                <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" download>CV</a></div>
+            </div>
+        </nav>
+
+        <!-- project section -->
+        <main id="main" class="project__container" data-scroll-section>
+
+            <div class="project__container-title" data-scroll>
+                <h1 class="anime-js-title" style="--title-fit: 10.1cqw; --wide-fit: calc((100vw - 80px) * .101); --two-line-fit: 20cqw">CAD &amp; 3D Modelling</h1>
+            </div>
+            <div class="project__container-subtitle" data-scroll>
+                <p>I use CAD to turn measurements into 3D models. I work with simple parts and prepare them for 3D printing.</p>
+            </div>
+
+            <div class="skill-gallery" id="gallery">
+                <section class="skill-scene">
+                    <div class="skill-art" aria-hidden="true">
+                        <img class="project__image project__image-one" src="images/cad-planes.webp" width="1536" height="1024" alt="" data-scroll data-scroll-speed="0.6">
+                    </div>
+                    <div class="skill-caption">
+                        <h2>What I do</h2>
+                        <p>I build a part around the measurements that matter for its use. Take a plate with two holes, for example. Its length and width define the outline, but the distance between the holes determines where it can be mounted. Working in CAD lets me adjust one measurement while keeping the others in place.</p>
+                    </div>
+                </section>
+                <section class="skill-scene">
+                    <div class="skill-art" aria-hidden="true">
+                        <img class="project__image" src="images/cad-section.webp" width="1536" height="1024" alt="" data-scroll data-scroll-speed="0.6">
+                    </div>
+                    <div class="skill-caption">
+                        <h2>My experience</h2>
+                        <p>I’ve modelled simple parts and adapted their shape when the dimensions needed to change. Preparing those models for 3D printing has made scale one of my final checks. I go back to the original measurements and compare them with the finished model to confirm its size before printing.</p>
+                    </div>
+                </section>
+            </div>
+
+            <div class="project-next-link" data-scroll>
+                <a href="project.html" aria-label="Next: AI Phone Receptionist">Next</a>
+            </div>
+        </main>
+    </div>
+
+    <script src="vendor/anime.min.js"></script>
+    <script src="js/project.js?v=skill-gallery"></script>
+</body>
+</html>

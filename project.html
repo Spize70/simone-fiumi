@@ -1,63 +1,96 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="author" content="Simone Fiumi">
-  <meta name="description" content="A voice assistant that answers the phone for restaurants in real time. It’s built with the OpenAI API and Twilio.">
-  <title>AI Phone Receptionist — Simone Fiumi</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/project.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Phone Receptionist — Simone Fiumi</title>
+    <meta name="author" content="Simone Fiumi">
+    <meta name="description" content="A voice assistant that answers the phone for restaurants in real time. It’s built with the OpenAI API and Twilio.">
+
+    <link rel="stylesheet" href="css/styles.css?v=mobile-rail" />
+
+    <script src="vendor/TweenMax.min.js"></script>
+    <link rel="stylesheet" href="vendor/locomotive-scroll.min.css">
+    <script src="vendor/locomotive-scroll.min.js"></script>
+    <link rel="stylesheet" href="css/project.css?v=mobile-layout">
 </head>
-<body class="project-page">
-  <div class="wrapper">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <nav class="menu" aria-label="Main navigation">
-      <a class="menu__logo" href="index.html" aria-label="Simone Fiumi, home">sf<span>.</span></a>
-      <div class="menu__items">
-        <a href="index.html#projects">Projects</a>
-        <a href="about.html">About</a>
-        <a href="Simone_Fiumi_CV.pdf" download>CV</a>
-      </div>
-    </nav>
-    <main id="main" class="project__container">
-      <header class="project__container-title">
-        <h1>AI Phone <em>Receptionist</em></h1>
-        <p class="project__container-subtitle">Real-time voice assistant for restaurants · <span class="project-period">Jul–Aug 2026</span></p>
-      </header>
-      <div class="project-story">
-        <div class="project__container-images">
-          <div class="project__image project__image--screen">
-            <img src="images/ai-phone.jpg" alt="The Italian demo’s black-and-white homepage, with two outstretched hands above the headline." width="1440" height="900">
-          </div>
-        </div>
-        <div class="project-details">
-          <section>
-            <h2>Overview</h2>
-            <p>A voice assistant that answers the phone for restaurants in real time. It’s built with the OpenAI API and Twilio.</p>
-          </section>
-          <section>
-            <h2>My role</h2>
-            <p>I helped rebuild it at NetaWebs. It keeps up when a caller interrupts. I also worked on keeping the cost per call down and making the replies sound more natural.</p>
-          </section>
-          <section>
-            <h2>Stack</h2>
-            <ul class="project-stack" role="list">
-                  <li>OpenAI API</li>
-                  <li>Twilio</li>
-                  <li>Vercel</li>
-            </ul>
-          </section>
-          <a class="project-action" href="https://aibotcall.vercel.app">Live demo (in Italian)</a>
-        </div>
-      </div>
-      <footer class="project-next-link">
-        <a href="bank-reconciliation.html">
-          <span>Next project</span>
-          <strong>Bank Reconciliation App</strong>
-        </a>
-      </footer>
-    </main>
-  </div>
+
+<body id="js-scroll" class="project-page project-ai-phone">
+    <div class="wrapper">
+
+        <!-- menu -->
+        <a class="skip-link" href="#main">Skip to content</a>
+        <nav class="menu" aria-label="Main navigation">
+            <div class="menu__logo">
+                <a href="index.html" aria-label="Simone Fiumi, home">SF</a>
+            </div>
+            <div class="menu__items">
+                <div class="menu__items-link"><a href="about.html">About</a></div>
+                <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" download>CV</a></div>
+            </div>
+        </nav>
+
+        <!-- project section -->
+        <main id="main" class="project__container" data-scroll-section>
+
+            <div class="project__container-title" data-scroll>
+                <h1 class="anime-js-title" style="--title-fit: 10.38cqw; --wide-fit: calc((100vw - 80px) * 0.1038); --two-line-fit: 18.85cqw">AI Phone Receptionist</h1>
+            </div>
+            <div class="project__container-subtitle" data-scroll>
+                <p>Real-time voice assistant for restaurants · <span class="project-period">Jul–Aug 2026</span></p>
+            </div>
+
+            <div class="project__container-images">
+                <div class="project__image project__image-one" data-scroll data-scroll-speed="1">
+                    <a class="project-screenshot" href="images/ai-phone.jpg" aria-label="View full-size image: The Italian demo’s black-and-white homepage, with two outstretched hands above the headline.">
+                        <img src="images/ai-phone.jpg" alt="The Italian demo’s black-and-white homepage, with two outstretched hands above the headline." width="1440" height="900">
+                    </a>
+                </div>
+                <div class="project__image project__image-two" data-scroll data-scroll-speed="4">
+                    <a class="project-screenshot" href="images/ai-phone-2.jpg" aria-label="View full-size image: Restaurant voice assistant solution.">
+                        <img src="images/ai-phone-2.jpg" alt="Restaurant voice assistant solution." width="1200" height="1000">
+                    </a>
+                </div>
+                <div class="project__image project__image-three">
+                    <a class="project-screenshot" href="images/ai-phone-3.jpg" aria-label="View full-size image: Sample conversation in the restaurant call flow.">
+                        <img src="images/ai-phone-3.jpg" alt="Sample conversation in the restaurant call flow." width="1200" height="1000">
+                    </a>
+                </div>
+                <div class="project__image project__image-four" data-scroll data-scroll-speed="4">
+                    <a class="project-screenshot" href="images/ai-phone-4.jpg" aria-label="View full-size image: Documentation for the phone receptionist.">
+                        <img src="images/ai-phone-4.jpg" alt="Documentation for the phone receptionist." width="1200" height="1000">
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-details">
+                <section>
+                    <h2>Overview</h2>
+                    <p>A voice assistant that answers the phone for restaurants in real time. It’s built with the OpenAI API and Twilio.</p>
+                </section>
+                <section>
+                    <h2>My role</h2>
+                    <p>I built the entire application myself at NetaWebs. I connected Twilio to the OpenAI API, handled callers interrupting mid-sentence and fine-tuned the replies for clarity and cost per call.</p>
+                </section>
+                <section>
+                    <h2>Stack</h2>
+                    <ul class="project-stack" role="list">
+                        <li>OpenAI API</li>
+                        <li>Twilio</li>
+                        <li>Vercel</li>
+                    </ul>
+                </section>
+                <a class="project-action" href="https://aibotcall.vercel.app">Live demo (in Italian)</a>
+            </div>
+
+            <div class="project-next-link" data-scroll>
+                <a href="netawebs.html" aria-label="Next: NetaWebs Website">Next</a>
+            </div>
+        </main>
+    </div>
+
+    <script src="vendor/anime.min.js"></script>
+    <script src="js/project.js"></script>
 </body>
 </html>

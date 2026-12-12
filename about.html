@@ -5,100 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About — Simone Fiumi</title>
   <meta name="author" content="Simone Fiumi">
-  <meta name="description" content="I’m Simone Fiumi, a software developer in Chioggia, Italy. I co-founded NetaWebs in Venice/Mestre.">
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/about.css">
+  <meta name="description" content="I’m Simone Fiumi, a software developer and co-founder of NetaWebs. I build websites, web apps and AI voice tools.">
+  <link rel="stylesheet" href="css/styles.css?v=mobile-rail">
+  <link rel="stylesheet" href="vendor/locomotive-scroll.min.css">
+  <link rel="stylesheet" href="css/about.css?v=mobile-layout">
+  <script defer src="vendor/TweenMax.min.js"></script>
+  <script defer src="vendor/locomotive-scroll.min.js"></script>
+  <script defer src="js/about.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <nav class="menu" aria-label="Main navigation">
-    <a class="menu__logo" href="index.html" aria-label="Simone Fiumi, home">sf<span>.</span></a>
-    <div class="menu__items">
-      <a href="index.html#projects">Projects</a>
-      <a href="about.html" aria-current="page">About</a>
-      <a href="Simone_Fiumi_CV.pdf" download>CV</a>
-    </div>
-  </nav>
-
-  <main class="about__container" id="main">
-    <header class="about-intro">
-      <h1>Hi, I’m <em>Simone Fiumi.</em></h1>
-      <div class="about-intro__copy">
-        <p>I live in Chioggia, Italy, and I build websites, web apps and small tools with AI. I co-founded NetaWebs, a small IT company in Venice/Mestre.</p>
-        <p class="about-intro__study">I’m in my first year at the University of Padova.</p>
+<body class="about">
+  <div class="wrapper">
+    <nav class="menu" aria-label="Main navigation">
+      <div class="menu__logo"><a href="index.html" aria-label="Simone Fiumi, home">sf</a></div>
+      <div class="menu__items">
+        <div class="menu__items-link active"><a href="about.html" aria-current="page">About</a></div>
+        <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" download>CV</a></div>
       </div>
-    </header>
+    </nav>
 
-    <section class="about-row">
-      <h2>Work</h2>
-      <p>I’ve worked as a software developer at NetaWebs since we started in November 2025. I also write proposals, specs and emails to clients, usually in Italian.</p>
-    </section>
+    <main id="js-scroll" aria-label="About Simone Fiumi">
+      <div class="about__container" data-scroll-section>
+        <p class="about__container-data" data-scroll>Hi, I’m <span>Simone Fiumi</span>. I build websites, web apps and AI voice tools.</p>
+        <p data-scroll>I’m a software developer at <span class="about__container-contact-link"><a href="netawebs.html">NetaWebs</a></span>, the IT company I co-founded.</p>
+        <p class="about__container-link about__study" data-scroll>I’m in my first year at the University of Padova.</p>
 
-    <section class="about-row">
-      <h2>Skills</h2>
-      <ul class="about-skills">
-        <li>Python</li>
-        <li>JavaScript/TypeScript</li>
-        <li>HTML/CSS</li>
-        <li>React/Next.js</li>
-        <li>SQL (Supabase/PostgreSQL)</li>
-        <li>Git/GitHub</li>
-        <li>Vercel</li>
-        <li>OpenAI API</li>
-        <li>Twilio</li>
-        <li>Prompt engineering</li>
-        <li>AI evaluation</li>
-        <li>CAD/3D modeling and 3D printing</li>
-        <li>Technical writing</li>
-      </ul>
-    </section>
+        <p data-scroll>We started in November 2025. Alongside development, I write proposals, specs and emails to clients, usually in Italian.</p>
+        <p class="about__container-link" data-scroll>My software skills include Python, JavaScript/TypeScript, HTML/CSS, React/Next.js, SQL (Supabase/PostgreSQL), Git/GitHub, Vercel, OpenAI API and Twilio. I also work on prompt engineering, AI evaluation and technical writing.</p>
+        <p id="cad" data-scroll>I use <span class="about__container-contact-link"><a href="cad-3d.html">CAD</a></span> to design parts in 3D, adjust their shape and dimensions, and prepare the models for <span>3D printing</span>.</p>
+        <p class="about__container-link" data-scroll>Italian is my native language. My English is at B2 (upper-intermediate).</p>
+        <p data-scroll>Outside work and study, I play the violin and do calisthenics.</p>
 
-    <section class="about-row">
-      <h2>Languages</h2>
-      <dl class="about-languages">
-        <div><dt>Italian</dt><dd>Native</dd></div>
-        <div><dt>English</dt><dd>B2, upper-intermediate</dd></div>
-      </dl>
-    </section>
-
-    <section class="about-row">
-      <h2>Certifications</h2>
-      <ul class="about-certs">
-        <li>
-          <span class="about-certs__title">Cisco Networking Academy</span>
-          <span class="about-certs__meta">ITIS Carlo Zuccante · CCNAv7 Introduction to Networks (2024); IT Essentials and Introduction to IoT (2022)</span>
-        </li>
-        <li>
-          <span class="about-certs__title"><a href="https://coursera.org/verify/EPFGA5VLREBX">Google Crash Course on Python</a></span>
-          <span class="about-certs__meta">Coursera · August 2023</span>
-        </li>
-        <li>
-          <span class="about-certs__title">INVALSI English B2 (listening)</span>
-        </li>
-        <li>
-          <span class="about-certs__title">EU drone pilot A1/A3</span>
-          <span class="about-certs__meta">Open subcategory, online training · valid until 24 October 2028</span>
-        </li>
-      </ul>
-    </section>
-
-    <section class="about-row">
-      <h2>Outside work</h2>
-      <p>I play the violin and I do calisthenics.</p>
-    </section>
-
-    <section class="about-row about-contact">
-      <h2>Contact</h2>
-      <div>
-        <p class="about-contact__intro">If you’d like to say hello, write to me.</p>
-        <a class="about-contact__email" href="mailto:simonrivers1211@gmail.com">simonrivers1211@<wbr>gmail.com</a>
-        <div class="about-contact__links">
-          <a href="https://www.linkedin.com/in/simone-fiumi-ab0063344/">LinkedIn</a>
-          <a href="https://github.com/Spize70">GitHub</a>
+        <p data-scroll>If you’d like to say hello, <span class="about__container-contact-link"><a href="mailto:simonrivers1211@gmail.com">write to me.</a></span></p>
+        <p class="about__container-link about__contact" data-scroll>
+          <a href="mailto:simonrivers1211@gmail.com">simonrivers1211@<wbr>gmail.com</a><br>
+          <a href="https://www.linkedin.com/in/simone-fiumi-ab0063344/">LinkedIn</a> <span class="contact-divider" aria-hidden="true">·</span>
+          <a href="https://github.com/Spize70">GitHub</a> <span class="contact-divider" aria-hidden="true">·</span>
           <a href="Simone_Fiumi_CV.pdf" download>Download CV</a>
-        </div>
+        </p>
       </div>
-    </section>
-  </main>
+    </main>
+    <div class="cursor-follow" aria-hidden="true"></div>
+  </div>
 </body>
 </html>

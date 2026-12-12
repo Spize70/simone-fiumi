@@ -1,63 +1,96 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="author" content="Simone Fiumi">
-  <meta name="description" content="The website for NetaWebs, the IT company I co-founded in Venice/Mestre.">
-  <title>NetaWebs Website — Simone Fiumi</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/project.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetaWebs Website — Simone Fiumi</title>
+    <meta name="author" content="Simone Fiumi">
+    <meta name="description" content="The company website I built for NetaWebs, with service pages and examples of our work.">
+
+    <link rel="stylesheet" href="css/styles.css?v=mobile-rail" />
+
+    <script src="vendor/TweenMax.min.js"></script>
+    <link rel="stylesheet" href="vendor/locomotive-scroll.min.css">
+    <script src="vendor/locomotive-scroll.min.js"></script>
+    <link rel="stylesheet" href="css/project.css?v=mobile-layout">
 </head>
-<body class="project-page">
-  <div class="wrapper">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <nav class="menu" aria-label="Main navigation">
-      <a class="menu__logo" href="index.html" aria-label="Simone Fiumi, home">sf<span>.</span></a>
-      <div class="menu__items">
-        <a href="index.html#projects">Projects</a>
-        <a href="about.html">About</a>
-        <a href="Simone_Fiumi_CV.pdf" download>CV</a>
-      </div>
-    </nav>
-    <main id="main" class="project__container">
-      <header class="project__container-title">
-        <h1>NetaWebs <em>Website</em></h1>
-        <p class="project__container-subtitle">Company website · NetaWebs</p>
-      </header>
-      <div class="project-story">
-        <div class="project__container-images">
-          <div class="project__image project__image--screen">
-            <img src="images/netawebs.jpg" alt="The NetaWebs homepage with the words “We take you Further” on a black-and-white background." width="1440" height="900">
-          </div>
-        </div>
-        <div class="project-details">
-          <section>
-            <h2>Overview</h2>
-            <p>The website for NetaWebs, the IT company I co-founded in Venice/Mestre.</p>
-          </section>
-          <section>
-            <h2>My role</h2>
-            <p>I built the site, including an animated Rubik’s cube, and wrote the text.</p>
-          </section>
-          <section>
-            <h2>Stack</h2>
-            <ul class="project-stack" role="list">
-                  <li>HTML/CSS</li>
-                  <li>JavaScript</li>
-                  <li>Vercel</li>
-            </ul>
-          </section>
-          <a class="project-action" href="https://netawebs.net">Visit the website</a>
-        </div>
-      </div>
-      <footer class="project-next-link">
-        <a href="riva.html">
-          <span>Next project</span>
-          <strong>Riva</strong>
-        </a>
-      </footer>
-    </main>
-  </div>
+
+<body id="js-scroll" class="project-page project-netawebs">
+    <div class="wrapper">
+
+        <!-- menu -->
+        <a class="skip-link" href="#main">Skip to content</a>
+        <nav class="menu" aria-label="Main navigation">
+            <div class="menu__logo">
+                <a href="index.html" aria-label="Simone Fiumi, home">SF</a>
+            </div>
+            <div class="menu__items">
+                <div class="menu__items-link"><a href="about.html">About</a></div>
+                <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" download>CV</a></div>
+            </div>
+        </nav>
+
+        <!-- project section -->
+        <main id="main" class="project__container" data-scroll-section>
+
+            <div class="project__container-title" data-scroll>
+                <h1 class="anime-js-title" style="--title-fit: 12.27cqw; --wide-fit: calc((100vw - 80px) * 0.1227); --two-line-fit: 22.7cqw">NetaWebs Website</h1>
+            </div>
+            <div class="project__container-subtitle" data-scroll>
+                <p>Company website · NetaWebs</p>
+            </div>
+
+            <div class="project__container-images">
+                <div class="project__image project__image-one" data-scroll data-scroll-speed="1">
+                    <a class="project-screenshot" href="images/netawebs.jpg" aria-label="View full-size image: The NetaWebs homepage with the words “We take you Further” on a black-and-white background.">
+                        <img src="images/netawebs.jpg" alt="The NetaWebs homepage with the words “We take you Further” on a black-and-white background." width="1440" height="900">
+                    </a>
+                </div>
+                <div class="project__image project__image-two" data-scroll data-scroll-speed="4">
+                    <a class="project-screenshot" href="images/netawebs-2.jpg" aria-label="View full-size image: The NetaWebs web design service.">
+                        <img src="images/netawebs-2.jpg" alt="The NetaWebs web design service." width="1200" height="1000">
+                    </a>
+                </div>
+                <div class="project__image project__image-three">
+                    <a class="project-screenshot" href="images/netawebs-3.jpg" aria-label="View full-size image: Detail of the black-and-white 3D animation on the NetaWebs website.">
+                        <img src="images/netawebs-3.jpg" alt="Detail of the black-and-white 3D animation on the NetaWebs website." width="1200" height="1000">
+                    </a>
+                </div>
+                <div class="project__image project__image-four" data-scroll data-scroll-speed="4">
+                    <a class="project-screenshot" href="images/netawebs-4.jpg" aria-label="View full-size image: A case study in the NetaWebs portfolio.">
+                        <img src="images/netawebs-4.jpg" alt="A case study in the NetaWebs portfolio." width="1200" height="1000">
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-details">
+                <section>
+                    <h2>Overview</h2>
+                    <p>The website introduces NetaWebs, the IT company I co-founded. Visitors can explore our services and see examples of our work.</p>
+                </section>
+                <section>
+                    <h2>My role</h2>
+                    <p>I built the company website and wrote the copy explaining our services.</p>
+                </section>
+                <section>
+                    <h2>Stack</h2>
+                    <ul class="project-stack" role="list">
+                        <li>HTML/CSS</li>
+                        <li>JavaScript</li>
+                        <li>Vercel</li>
+                    </ul>
+                </section>
+                <a class="project-action" href="https://netawebs.net">Visit the website</a>
+            </div>
+
+            <div class="project-next-link" data-scroll>
+                <a href="web-development.html" aria-label="Next: Web Development">Next</a>
+            </div>
+        </main>
+    </div>
+
+    <script src="vendor/anime.min.js"></script>
+    <script src="js/project.js"></script>
 </body>
 </html>

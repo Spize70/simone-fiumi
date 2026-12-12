@@ -1,88 +1,74 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080f24">
-  <meta name="author" content="Simone Fiumi">
-  <meta name="description" content="Selected websites, web apps and AI projects by Simone Fiumi, a software developer based in Chioggia, Italy.">
-  <title>Simone Fiumi — Portfolio</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/horizontal-scroll.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="author" content="Simone Fiumi">
+    <meta name="description" content="I’m Simone Fiumi, a software developer. Explore my work in web development, AI voice tools and 3D CAD, and see the projects I’ve built.">
+    <title>Simone Fiumi — Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css?v=mobile-rail">
+    <script defer src="js/horizontal-scroll.js"></script>
+    <script defer src="js/home.js?v=mobile-rail"></script>
+    <noscript>
+        <style>
+            html:has(body.home), body.home { overflow: auto; }
+            .home .container { display: flex; width: max-content; }
+            .home .container__item { flex: none; }
+        </style>
+    </noscript>
 </head>
 <body class="home">
-  <div class="wrapper">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <nav class="menu" aria-label="Main navigation">
-      <a class="menu__logo" href="index.html" aria-label="Simone Fiumi, home">sf<span>.</span></a>
-      <div class="menu__items">
-        <a href="#projects" aria-current="location">Projects</a>
-        <a href="about.html">About</a>
-        <a href="Simone_Fiumi_CV.pdf" download>CV</a>
-      </div>
-    </nav>
-
-    <main id="main">
-      <header class="container__item-header">
-        <div class="hero-copy">
-          <h1><span>Simone Fiumi</span><em>Portfolio</em></h1>
-          <p>Software developer <span aria-hidden="true">/</span> Chioggia, Italy</p>
-        </div>
-        <img class="hero-art" src="images/hero.webp" alt="" fetchpriority="high">
-      </header>
-
-      <section id="projects" aria-labelledby="projects-heading">
-        <header class="projects-heading">
-          <h2 id="projects-heading">Selected projects</h2>
-          <div class="rail-controls" hidden>
-            <button type="button" class="rail-prev" aria-controls="project-list" aria-label="Previous projects" disabled>Prev</button>
-            <span class="rail-divider" aria-hidden="true"></span>
-            <button type="button" class="rail-next" aria-controls="project-list" aria-label="Next projects">Next</button>
-          </div>
-        </header>
-        <ul class="container" id="project-list" tabindex="0" aria-label="Project gallery">
-          <li class="container__item">
-            <a href="project.html">
-              <div class="project-cover cover-phone"><img src="images/ai-phone.jpg" width="1440" height="900" alt=""></div>
-              <h3 class="container__item-title">AI Phone Receptionist</h3>
-              <p>Real-time voice assistant · 2026</p>
-            </a>
-          </li>
-          <li class="container__item">
-            <a href="bank-reconciliation.html">
-              <div class="project-cover cover-abstract"><img src="images/bank.webp" width="1440" height="900" alt=""></div>
-              <h3 class="container__item-title">Bank Reconciliation App</h3>
-              <p>Web app for an accounting firm · 2026</p>
-            </a>
-          </li>
-          <li class="container__item">
-            <a href="netawebs.html">
-              <div class="project-cover cover-neta"><img src="images/netawebs.jpg" width="1440" height="900" alt=""></div>
-              <h3 class="container__item-title">NetaWebs Website</h3>
-              <p>Company website</p>
-            </a>
-          </li>
-          <li class="container__item">
-            <a href="riva.html">
-              <div class="project-cover cover-riva"><img src="images/riva.jpg" width="1440" height="900" alt=""></div>
-              <h3 class="container__item-title">Riva</h3>
-              <p>Property-management demo · 2026</p>
-            </a>
-          </li>
-          <li class="container__item">
-            <a href="construction-site.html">
-              <div class="project-cover cover-abstract"><img class="construction-art" src="images/construction.webp" width="1440" height="900" alt=""></div>
-              <h3 class="container__item-title">Construction-Site App</h3>
-              <p>Hosting &amp; maintenance</p>
-            </a>
-          </li>
-        </ul>
-      </section>
-    </main>
-    <footer class="home-footer">
-      <span>Simone Fiumi</span>
-      <a href="mailto:simonrivers1211@gmail.com">simonrivers1211@gmail.com</a>
-    </footer>
-  </div>
+    <div class="wrapper">
+        <a class="skip-link" href="#skills">Skip to skills</a>
+        <nav class="menu" aria-label="Main navigation">
+            <div class="menu__logo"><a href="index.html" aria-label="Simone Fiumi, home">sf</a></div>
+            <div class="menu__items">
+                <div class="menu__items-link"><a href="about.html">About</a></div>
+                <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" download>CV</a></div>
+            </div>
+        </nav>
+        <main class="container" aria-label="Portfolio">
+            <div class="container__item container__item-header">
+                <h1>Simone Fiumi<br><span class="portfolio-word">Portfolio</span></h1>
+                <a class="explore-work" href="#skills">Explore work <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="container__item cover-web">
+                <a class="project-card" id="skills" href="web-development.html">
+                    <span class="card-kind">Core specialty</span>
+                    <h2 class="container__item-title">Web Development</h2>
+                    <p class="card-summary">I build company websites and web apps, including a planner for holiday rentals.</p>
+                </a>
+            </div>
+            <div class="container__item cover-voice">
+                <a class="project-card" id="voice" href="ai-and-voice.html">
+                    <span class="card-kind">Core specialty</span>
+                    <h2 class="container__item-title">AI &amp; Voice Tools</h2>
+                    <p class="card-summary">I build voice assistants and test how they respond when a caller pauses or interrupts.</p>
+                </a>
+            </div>
+            <div class="container__item cover-cad">
+                <a class="project-card" id="cad" href="cad-3d.html">
+                    <span class="card-kind">Design skill</span>
+                    <h2 class="container__item-title">CAD &amp; 3D Modelling</h2>
+                    <p class="card-summary">I model parts in CAD, refine their dimensions and prepare them for 3D printing.</p>
+                </a>
+            </div>
+            <div class="container__item cover-receptionist">
+                <a class="project-card" id="projects" href="project.html">
+                    <span class="card-kind">Project</span>
+                    <h2 class="container__item-title">AI Phone Receptionist</h2>
+                    <p class="card-summary">I built a restaurant phone assistant from scratch using Twilio and the OpenAI API.</p>
+                </a>
+            </div>
+            <div class="container__item cover-netawebs">
+                <a class="project-card" href="netawebs.html">
+                    <span class="card-kind">Project</span>
+                    <h2 class="container__item-title">NetaWebs Website</h2>
+                    <p class="card-summary">I built the website for the IT company I co-founded and wrote its service pages.</p>
+                </a>
+            </div>
+        </main>
+    </div>
 </body>
 </html>
