@@ -4,13 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RES AI Phone Receptionist — Simone Fiumi</title>
+    <title data-i18n="res.title">RES AI Phone Receptionist — Simone Fiumi</title>
     <meta name="author" content="Simone Fiumi">
-    <meta name="description" content="How I built RES, an AI phone receptionist for restaurants, with Next.js, React, TypeScript, Telnyx and a PostgreSQL database on Supabase.">
+    <meta name="description" content="How I built RES, an AI phone receptionist for restaurants, with Next.js, React, TypeScript, Telnyx and a PostgreSQL database on Supabase." data-i18n-attr="content:res.description">
 
     <link rel="preload" href="fonts/hurricane.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/styles.css?v=mono-transition" />
     <link rel="stylesheet" href="css/page-transition.css?v=mono-transition">
+    <link rel="stylesheet" href="css/i18n.css">
     <script src="js/page-transition.js"></script>
     <link rel="stylesheet" href="css/text-reveal.css?v=on-entry">
     <script src="js/text-reveal.js?v=on-entry"></script>
@@ -24,13 +25,13 @@
     <div class="wrapper">
 
         <!-- menu -->
-        <a class="skip-link" href="#main">Skip to content</a>
-        <nav class="menu" aria-label="Main navigation">
+        <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+        <nav class="menu" aria-label="Main navigation" data-i18n-attr="aria-label:nav.main">
             <div class="menu__logo">
-                <a href="index.html" aria-label="Simone Fiumi, home">SF</a>
+                <a href="index.html" aria-label="Simone Fiumi, home" data-i18n-attr="aria-label:nav.home">SF</a>
             </div>
             <div class="menu__items">
-                <div class="menu__items-link"><a href="about.html">About</a></div>
+                <div class="menu__items-link"><a href="about.html" data-i18n="nav.about">About</a></div>
                 <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" download>CV</a></div>
             </div>
         </nav>
@@ -39,66 +40,68 @@
         <main id="main" class="project__container" data-scroll-section>
 
             <div class="project__container-title" data-scroll>
-                <h1 class="anime-js-title" style="--title-fit: 10.38cqw; --wide-fit: calc((100vw - 80px) * 0.1038); --two-line-fit: 18.85cqw">RES — AI Receptionist</h1>
+                <h1 class="anime-js-title" style="--title-fit: 10.38cqw; --wide-fit: calc((100vw - 80px) * 0.1038); --two-line-fit: 18.85cqw" data-i18n="res.name">RES — AI Receptionist</h1>
             </div>
             <div class="project__container-subtitle" data-scroll>
-                <p>Restaurant bookings by phone · <span class="project-period">Jul–Aug 2026</span></p>
+                <p data-i18n="res.subtitle">Restaurant bookings by phone · <span class="project-period" data-i18n="res.period">Jul–Aug 2026</span></p>
             </div>
-            <ul class="project-stack" aria-label="Technology stack" role="list">
+            <ul class="project-stack" aria-label="Technology stack" role="list" data-i18n-attr="aria-label:project.stack">
                 <li>Next.js</li>
                 <li>React</li>
                 <li>TypeScript</li>
                 <li>Node.js</li>
-                <li>PostgreSQL on Supabase</li>
+                <li data-i18n="tech.postgres">PostgreSQL on Supabase</li>
                 <li>Telnyx Voice AI</li>
                 <li>Vercel</li>
             </ul>
 
             <div class="project__container-images">
                 <div class="project__image project__image-one" data-scroll data-scroll-speed="1">
-                    <a class="project-screenshot" href="images/ai-phone.jpg" aria-label="View full-size image: The Italian demo’s black-and-white homepage, with two outstretched hands above the headline.">
-                        <img src="images/ai-phone.jpg" alt="The Italian demo’s black-and-white homepage, with two outstretched hands above the headline." width="1440" height="900">
+                    <a class="project-screenshot" href="images/ai-phone.jpg" aria-label="View full-size image: The Italian demo’s black-and-white homepage, with two outstretched hands above the headline." data-i18n-attr="aria-label:res.homepageFull">
+                        <img src="images/ai-phone.jpg" alt="The Italian demo’s black-and-white homepage, with two outstretched hands above the headline." width="1440" height="900" data-i18n-attr="alt:res.homepage">
                     </a>
                 </div>
                 <div class="project__image project__image-two" data-scroll data-scroll-speed="4">
-                    <a class="project-screenshot" href="images/ai-phone-2.jpg" aria-label="View full-size image: Restaurant voice assistant solution.">
-                        <img src="images/ai-phone-2.jpg" alt="Restaurant voice assistant solution." width="1200" height="1000">
+                    <a class="project-screenshot" href="images/ai-phone-2.jpg" aria-label="View full-size image: Restaurant voice assistant solution." data-i18n-attr="aria-label:res.assistantFull">
+                        <img src="images/ai-phone-2.jpg" alt="Restaurant voice assistant solution." width="1200" height="1000" data-i18n-attr="alt:res.assistant">
                     </a>
                 </div>
                 <div class="project__image project__image-three">
-                    <a class="project-screenshot" href="images/ai-phone-3.jpg" aria-label="View full-size image: Sample conversation in the restaurant call flow.">
-                        <img src="images/ai-phone-3.jpg" alt="Sample conversation in the restaurant call flow." width="1200" height="1000">
+                    <a class="project-screenshot" href="images/ai-phone-3.jpg" aria-label="View full-size image: Sample conversation in the restaurant call flow." data-i18n-attr="aria-label:res.conversationFull">
+                        <img src="images/ai-phone-3.jpg" alt="Sample conversation in the restaurant call flow." width="1200" height="1000" data-i18n-attr="alt:res.conversation">
                     </a>
                 </div>
                 <div class="project__image project__image-four" data-scroll data-scroll-speed="4">
-                    <a class="project-screenshot" href="images/ai-phone-4.jpg" aria-label="View full-size image: Documentation for the phone receptionist.">
-                        <img src="images/ai-phone-4.jpg" alt="Documentation for the phone receptionist." width="1200" height="1000">
+                    <a class="project-screenshot" href="images/ai-phone-4.jpg" aria-label="View full-size image: Documentation for the phone receptionist." data-i18n-attr="aria-label:res.docsFull">
+                        <img src="images/ai-phone-4.jpg" alt="Documentation for the phone receptionist." width="1200" height="1000" data-i18n-attr="alt:res.docs">
                     </a>
                 </div>
             </div>
 
             <div class="project-details">
                 <section>
-                    <h2>From call to calendar</h2>
-                    <p>A guest calls to book a table for four at eight. RES checks the restaurant’s opening hours and how many seats are left for that service. It reads back the details and asks for confirmation before adding the reservation to the staff calendar.</p>
+                    <h2 data-i18n="res.call">From call to calendar</h2>
+                    <p data-i18n="res.booking">A guest calls to book a table for four at eight. RES checks the restaurant’s opening hours and how many seats are left for that service. It reads back the details and asks for confirmation before adding the reservation to the staff calendar.</p>
                 </section>
                 <section>
-                    <h2>Building the voice assistant</h2>
-                    <p>I built RES from scratch at NetaWebs. I connected Twilio to OpenAI Realtime for the first version, then moved calls, transcription and speech to Telnyx. I tested interruptions, shortened spoken replies and tracked how much each call cost.</p>
+                    <h2 data-i18n="res.build">Building the voice assistant</h2>
+                    <p data-i18n="res.voice">I built RES from scratch at NetaWebs. I connected Twilio to OpenAI Realtime for the first version, then moved calls, transcription and speech to Telnyx. I tested interruptions, shortened spoken replies and tracked how much each call cost.</p>
                 </section>
                 <section>
-                    <h2>App and database</h2>
-                    <p>I built the calendar in React and the booking API in Next.js with TypeScript. PostgreSQL on Supabase stores opening hours, capacity and reservations. Supabase Auth identifies staff, and row-level security limits access to the restaurants they manage.</p>
+                    <h2 data-i18n="res.app">App and database</h2>
+                    <p data-i18n="res.database">I built the calendar in React and the booking API in Next.js with TypeScript. PostgreSQL on Supabase stores opening hours, capacity and reservations. Supabase Auth identifies staff, and row-level security limits access to the restaurants they manage.</p>
                 </section>
-                <a class="project-action" href="https://aibotcall.vercel.app">Live demo (in Italian)</a>
+                <a class="project-action" href="https://aibotcall.vercel.app" data-i18n="res.demo">Live demo (in Italian)</a>
             </div>
 
             <div class="project-next-link" data-scroll>
-                <a href="netawebs.html" aria-label="Next: NetaWebs Website">Next</a>
+                <a href="netawebs.html" aria-label="Next: NetaWebs Website" data-i18n-attr="aria-label:next.neta" data-i18n="nav.next">Next</a>
             </div>
         </main>
     </div>
 
+    <button type="button" class="lang-toggle" aria-label="IT / EN — Switch to Italian" data-i18n-attr="aria-label:switch.label" hidden>IT / EN</button>
+    <script src="js/i18n.js"></script>
     <script src="js/project.js?v=section-links"></script>
 </body>
 </html>

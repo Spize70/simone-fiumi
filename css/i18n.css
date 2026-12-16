@@ -1,0 +1,34 @@
+.lang-toggle {
+    position: fixed;
+    top: 63px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    padding: 0 12px;
+    height: 40px;
+    border: 0;
+    background: #000;
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.lang-toggle::after {
+    content: "";
+    position: absolute;
+    bottom: 9px;
+    right: 12px;
+    width: 1.33em;
+    border-bottom: 1px solid;
+}
+
+.lang-toggle:lang(it)::after {
+    left: 12px;
+    right: auto;
+    width: .95em;
+}
+
+@media (max-width: 900px), (pointer: coarse) {
+    .lang-toggle { top: 30px; }
+}

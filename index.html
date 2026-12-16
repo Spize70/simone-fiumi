@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
     <meta name="author" content="Simone Fiumi">
-    <meta name="description" content="I’m Simone Fiumi, a software developer specialising in AI integration. Explore my work with private language models, voice assistants, web apps and 3D CAD.">
+    <meta name="description" content="I’m Simone Fiumi, a software developer specialising in AI integration. Explore my work with private language models, voice assistants, web apps and 3D CAD." data-i18n-attr="content:home.description">
     <title>Simone Fiumi — Portfolio</title>
     <link rel="preload" href="fonts/hurricane.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/styles.css?v=mono-transition">
     <link rel="stylesheet" href="css/page-transition.css?v=mono-transition">
+    <link rel="stylesheet" href="css/i18n.css">
+    <script src="js/i18n.js" defer></script>
     <script src="js/page-transition.js"></script>
     <link rel="stylesheet" href="css/text-reveal.css?v=on-entry">
     <script src="js/text-reveal.js?v=on-entry"></script>
@@ -25,55 +27,56 @@
 </head>
 <body class="home">
     <div class="wrapper">
-        <a class="skip-link" href="#skills">Skip to skills</a>
-        <nav class="menu" aria-label="Main navigation">
-            <div class="menu__logo"><a href="index.html" aria-label="Simone Fiumi, home">SF</a></div>
+        <a class="skip-link" href="#skills" data-i18n="home.skip">Skip to skills</a>
+        <nav class="menu" aria-label="Main navigation" data-i18n-attr="aria-label:nav.main">
+            <div class="menu__logo"><a href="index.html" aria-label="Simone Fiumi, home" data-i18n-attr="aria-label:nav.home">SF</a></div>
             <div class="menu__items">
-                <div class="menu__items-link"><a href="about.html">About</a></div>
+                <div class="menu__items-link"><a href="about.html" data-i18n="nav.about">About</a></div>
                 <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" download>CV</a></div>
             </div>
         </nav>
         <main class="container" aria-label="Portfolio">
             <div class="container__item container__item-header">
                 <h1>Simone Fiumi<br><span class="portfolio-word">Portfolio</span></h1>
-                <a class="explore-work" href="#skills">Explore work <span aria-hidden="true">→</span></a>
+                <a class="explore-work" href="#skills" data-i18n="home.explore">Explore work <span aria-hidden="true">→</span></a>
             </div>
             <div class="container__item cover-web">
                 <a class="project-card" id="skills" href="web-development.html">
-                    <span class="card-kind">Core specialty</span>
-                    <h2 class="container__item-title">Web Development</h2>
-                    <p class="card-summary">I build company websites and web apps, including a planner for holiday rentals.</p>
+                    <span class="card-kind" data-i18n="home.core">Core specialty</span>
+                    <h2 class="container__item-title" data-i18n="web.name">Web Development</h2>
+                    <p class="card-summary" data-i18n="home.web">I build company websites and web apps, including a planner for holiday rentals.</p>
                 </a>
             </div>
             <div class="container__item cover-voice">
                 <a class="project-card" id="voice" href="ai-and-voice.html">
-                    <span class="card-kind">Core specialty</span>
-                    <h2 class="container__item-title">AI &amp; Voice Tools</h2>
-                    <p class="card-summary">I integrate AI into existing apps, fine-tune private models and build voice assistants.</p>
+                    <span class="card-kind" data-i18n="home.core">Core specialty</span>
+                    <h2 class="container__item-title" data-i18n="voice.name">AI &amp; Voice Tools</h2>
+                    <p class="card-summary" data-i18n="home.voice">I integrate AI into existing apps, fine-tune private models and build voice assistants.</p>
                 </a>
             </div>
             <div class="container__item cover-cad">
                 <a class="project-card" id="cad" href="cad-3d.html">
-                    <span class="card-kind">Design skill</span>
-                    <h2 class="container__item-title">CAD &amp; 3D Modelling</h2>
-                    <p class="card-summary">I model parts in CAD, refine their dimensions and prepare them for 3D printing.</p>
+                    <span class="card-kind" data-i18n="home.design">Design skill</span>
+                    <h2 class="container__item-title" data-i18n="cad.name">CAD &amp; 3D Modelling</h2>
+                    <p class="card-summary" data-i18n="home.cad">I model parts in CAD, refine their dimensions and prepare them for 3D printing.</p>
                 </a>
             </div>
             <div class="container__item cover-receptionist">
                 <a class="project-card" id="projects" href="project.html">
-                    <span class="card-kind">Project</span>
-                    <h2 class="container__item-title">RES — AI Receptionist</h2>
-                    <p class="card-summary">RES answers restaurant calls, checks availability and books tables in the staff calendar.</p>
+                    <span class="card-kind" data-i18n="home.project">Project</span>
+                    <h2 class="container__item-title" data-i18n="res.name">RES — AI Receptionist</h2>
+                    <p class="card-summary" data-i18n="home.res">RES answers restaurant calls, checks availability and books tables in the staff calendar.</p>
                 </a>
             </div>
             <div class="container__item cover-netawebs">
                 <a class="project-card" href="netawebs.html">
-                    <span class="card-kind">Project</span>
-                    <h2 class="container__item-title">NetaWebs Website</h2>
-                    <p class="card-summary">I built the site for the IT company I co-founded, including its interactive 3D cube.</p>
+                    <span class="card-kind" data-i18n="home.project">Project</span>
+                    <h2 class="container__item-title" data-i18n="neta.name">NetaWebs Website</h2>
+                    <p class="card-summary" data-i18n="home.neta">I built the site for the IT company I co-founded, including its interactive 3D cube.</p>
                 </a>
             </div>
         </main>
     </div>
+    <button type="button" class="lang-toggle" aria-label="IT / EN — Switch to Italian" data-i18n-attr="aria-label:switch.label" hidden>IT / EN</button>
 </body>
 </html>

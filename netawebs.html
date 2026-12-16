@@ -4,13 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NetaWebs Website — Simone Fiumi</title>
+    <title data-i18n="neta.title">NetaWebs Website — Simone Fiumi</title>
     <meta name="author" content="Simone Fiumi">
-    <meta name="description" content="The NetaWebs site I built with Next.js and React, featuring an interactive Three.js cube and a portfolio of client work.">
+    <meta name="description" content="The NetaWebs site I built with Next.js and React, featuring an interactive Three.js cube and a portfolio of client work." data-i18n-attr="content:neta.description">
 
     <link rel="preload" href="fonts/hurricane.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/styles.css?v=mono-transition" />
     <link rel="stylesheet" href="css/page-transition.css?v=mono-transition">
+    <link rel="stylesheet" href="css/i18n.css">
     <script src="js/page-transition.js"></script>
     <link rel="stylesheet" href="css/text-reveal.css?v=on-entry">
     <script src="js/text-reveal.js?v=on-entry"></script>
@@ -24,13 +25,13 @@
     <div class="wrapper">
 
         <!-- menu -->
-        <a class="skip-link" href="#main">Skip to content</a>
-        <nav class="menu" aria-label="Main navigation">
+        <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+        <nav class="menu" aria-label="Main navigation" data-i18n-attr="aria-label:nav.main">
             <div class="menu__logo">
-                <a href="index.html" aria-label="Simone Fiumi, home">SF</a>
+                <a href="index.html" aria-label="Simone Fiumi, home" data-i18n-attr="aria-label:nav.home">SF</a>
             </div>
             <div class="menu__items">
-                <div class="menu__items-link"><a href="about.html">About</a></div>
+                <div class="menu__items-link"><a href="about.html" data-i18n="nav.about">About</a></div>
                 <div class="menu__items-link"><a href="Simone_Fiumi_CV.pdf" download>CV</a></div>
             </div>
         </nav>
@@ -39,12 +40,12 @@
         <main id="main" class="project__container" data-scroll-section>
 
             <div class="project__container-title" data-scroll>
-                <h1 class="anime-js-title" style="--title-fit: 12.27cqw; --wide-fit: calc((100vw - 80px) * 0.1227); --two-line-fit: 22.7cqw">NetaWebs Website</h1>
+                <h1 class="anime-js-title" style="--title-fit: 12.27cqw; --wide-fit: calc((100vw - 80px) * 0.1227); --two-line-fit: 22.7cqw" data-i18n="neta.name">NetaWebs Website</h1>
             </div>
             <div class="project__container-subtitle" data-scroll>
-                <p>Company website · NetaWebs</p>
+                <p data-i18n="neta.subtitle">Company website · NetaWebs</p>
             </div>
-            <ul class="project-stack" aria-label="Technology stack" role="list">
+            <ul class="project-stack" aria-label="Technology stack" role="list" data-i18n-attr="aria-label:project.stack">
                 <li>Next.js</li>
                 <li>React</li>
                 <li>TypeScript</li>
@@ -56,49 +57,51 @@
 
             <div class="project__container-images">
                 <div class="project__image project__image-one" data-scroll data-scroll-speed="1">
-                    <a class="project-screenshot" href="images/netawebs.jpg" aria-label="View full-size image: The NetaWebs homepage with the words “We take you Further” on a black-and-white background.">
-                        <img src="images/netawebs.jpg" alt="The NetaWebs homepage with the words “We take you Further” on a black-and-white background." width="1440" height="900">
+                    <a class="project-screenshot" href="images/netawebs.jpg" aria-label="View full-size image: The NetaWebs homepage with the words “We take you Further” on a black-and-white background." data-i18n-attr="aria-label:neta.homepageFull">
+                        <img src="images/netawebs.jpg" alt="The NetaWebs homepage with the words “We take you Further” on a black-and-white background." width="1440" height="900" data-i18n-attr="alt:neta.homepage">
                     </a>
                 </div>
                 <div class="project__image project__image-two" data-scroll data-scroll-speed="4">
-                    <a class="project-screenshot" href="images/netawebs-2.jpg" aria-label="View full-size image: The NetaWebs web design service.">
-                        <img src="images/netawebs-2.jpg" alt="The NetaWebs web design service." width="1200" height="1000">
+                    <a class="project-screenshot" href="images/netawebs-2.jpg" aria-label="View full-size image: The NetaWebs web design service." data-i18n-attr="aria-label:neta.serviceFull">
+                        <img src="images/netawebs-2.jpg" alt="The NetaWebs web design service." width="1200" height="1000" data-i18n-attr="alt:neta.service">
                     </a>
                 </div>
                 <div class="project__image project__image-three">
-                    <a class="project-screenshot" href="images/netawebs-3.jpg" aria-label="View full-size image: Detail of the black-and-white 3D animation on the NetaWebs website.">
-                        <img src="images/netawebs-3.jpg" alt="Detail of the black-and-white 3D animation on the NetaWebs website." width="1200" height="1000">
+                    <a class="project-screenshot" href="images/netawebs-3.jpg" aria-label="View full-size image: Detail of the black-and-white 3D animation on the NetaWebs website." data-i18n-attr="aria-label:neta.animationFull">
+                        <img src="images/netawebs-3.jpg" alt="Detail of the black-and-white 3D animation on the NetaWebs website." width="1200" height="1000" data-i18n-attr="alt:neta.animation">
                     </a>
                 </div>
                 <div class="project__image project__image-four" data-scroll data-scroll-speed="4">
-                    <a class="project-screenshot" href="images/netawebs-4.jpg" aria-label="View full-size image: A case study in the NetaWebs portfolio.">
-                        <img src="images/netawebs-4.jpg" alt="A case study in the NetaWebs portfolio." width="1200" height="1000">
+                    <a class="project-screenshot" href="images/netawebs-4.jpg" aria-label="View full-size image: A case study in the NetaWebs portfolio." data-i18n-attr="aria-label:neta.caseFull">
+                        <img src="images/netawebs-4.jpg" alt="A case study in the NetaWebs portfolio." width="1200" height="1000" data-i18n-attr="alt:neta.case">
                     </a>
                 </div>
             </div>
 
             <div class="project-details">
                 <section>
-                    <h2>Design and copy</h2>
-                    <p>I built the website for NetaWebs, the IT company I co-founded. I wrote the service pages to explain what we build and put together a portfolio where visitors can explore individual projects.</p>
+                    <h2 data-i18n="neta.design">Design and copy</h2>
+                    <p data-i18n="neta.copy">I built the website for NetaWebs, the IT company I co-founded. I wrote the service pages to explain what we build and put together a portfolio where visitors can explore individual projects.</p>
                 </section>
                 <section>
-                    <h2>Interactive 3D</h2>
-                    <p>I used Three.js and React Three Fiber to turn the service menu into an interactive cube. The page loads the 3D scene separately so visitors can start reading the introduction while the cube loads.</p>
+                    <h2 data-i18n="neta.interactive">Interactive 3D</h2>
+                    <p data-i18n="neta.cube">I used Three.js and React Three Fiber to turn the service menu into an interactive cube. The page loads the 3D scene separately so visitors can start reading the introduction while the cube loads.</p>
                 </section>
                 <section>
-                    <h2>Page structure</h2>
-                    <p>I built a shared React layout for the service pages. Next.js reads each service’s copy and chapter sequence from TypeScript files, so I can update the content in one place and reuse the layout across the site.</p>
+                    <h2 data-i18n="neta.structure">Page structure</h2>
+                    <p data-i18n="neta.layout">I built a shared React layout for the service pages. Next.js reads each service’s copy and chapter sequence from TypeScript files, so I can update the content in one place and reuse the layout across the site.</p>
                 </section>
-                <a class="project-action" href="https://netawebs.net">Visit the website</a>
+                <a class="project-action" href="https://netawebs.net" data-i18n="neta.visit">Visit the website</a>
             </div>
 
             <div class="project-next-link" data-scroll>
-                <a href="web-development.html" aria-label="Next: Web Development">Next</a>
+                <a href="web-development.html" aria-label="Next: Web Development" data-i18n-attr="aria-label:next.web" data-i18n="nav.next">Next</a>
             </div>
         </main>
     </div>
 
+    <button type="button" class="lang-toggle" aria-label="IT / EN — Switch to Italian" data-i18n-attr="aria-label:switch.label" hidden>IT / EN</button>
+    <script src="js/i18n.js"></script>
     <script src="js/project.js?v=section-links"></script>
 </body>
 </html>
