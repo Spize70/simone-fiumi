@@ -212,9 +212,6 @@
 .skill-page .project__container {
     --gallery-width: min(90vw, 1380px);
 }
-.skill-page .menu {
-    background: #000;
-}
 .skill-page .project__container-title,
 .skill-page .project__container-subtitle,
 .skill-gallery {
@@ -227,6 +224,12 @@
 .skill-page .project__container-title h1 {
     max-width: 100%;
     text-align: right;
+}
+@media (min-width: 1106px) {
+    /* Fit "CAD e modellazione 3D" to the gallery, including its side gutters. */
+    .skill-page:lang(it) h1[data-i18n="cad.name"] {
+        font-size: min(140px, 9.7cqw);
+    }
 }
 .skill-page .project__container-subtitle p {
     max-width: 45ch;
