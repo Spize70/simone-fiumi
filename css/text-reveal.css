@@ -9,6 +9,9 @@
 .copy-ink-line, .copy-ink-blur { display: inline-block; }
 
 @media screen and (prefers-reduced-motion: no-preference) {
+    .copy-ink-preparing main :is(h1, h2, p, .project-stack),
+    .copy-ink-pending { opacity: 0; }
+
     .copy-ink-line {
         -webkit-filter: url("#copy-ink-threshold") blur(.4px);
         filter: url("#copy-ink-threshold") blur(.4px);

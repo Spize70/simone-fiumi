@@ -4,19 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Phone Receptionist — Simone Fiumi</title>
+    <title>RES AI Phone Receptionist — Simone Fiumi</title>
     <meta name="author" content="Simone Fiumi">
-    <meta name="description" content="A voice assistant that answers the phone for restaurants in real time. It’s built with the OpenAI API and Twilio.">
+    <meta name="description" content="How I built RES, an AI phone receptionist for restaurants, with Next.js, React, TypeScript, Telnyx and a PostgreSQL database on Supabase.">
 
-    <link rel="stylesheet" href="css/styles.css?v=sf-monogram" />
-    <link rel="stylesheet" href="css/page-transition.css">
+    <link rel="preload" href="fonts/hurricane.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/styles.css?v=mono-transition" />
+    <link rel="stylesheet" href="css/page-transition.css?v=mono-transition">
     <script src="js/page-transition.js"></script>
-    <link rel="stylesheet" href="css/text-reveal.css">
-    <script defer src="js/text-reveal.js"></script>
+    <link rel="stylesheet" href="css/text-reveal.css?v=on-entry">
+    <script src="js/text-reveal.js?v=on-entry"></script>
 
     <link rel="stylesheet" href="vendor/locomotive-scroll.min.css">
     <script src="vendor/locomotive-scroll.min.js"></script>
-    <link rel="stylesheet" href="css/project.css?v=light-mosaic">
+    <link rel="stylesheet" href="css/project.css?v=project-details">
 </head>
 
 <body id="js-scroll" class="project-page project-ai-phone">
@@ -38,11 +39,20 @@
         <main id="main" class="project__container" data-scroll-section>
 
             <div class="project__container-title" data-scroll>
-                <h1 class="anime-js-title" style="--title-fit: 10.38cqw; --wide-fit: calc((100vw - 80px) * 0.1038); --two-line-fit: 18.85cqw">AI Phone Receptionist</h1>
+                <h1 class="anime-js-title" style="--title-fit: 10.38cqw; --wide-fit: calc((100vw - 80px) * 0.1038); --two-line-fit: 18.85cqw">RES — AI Receptionist</h1>
             </div>
             <div class="project__container-subtitle" data-scroll>
-                <p>Real-time voice assistant for restaurants · <span class="project-period">Jul–Aug 2026</span></p>
+                <p>Restaurant bookings by phone · <span class="project-period">Jul–Aug 2026</span></p>
             </div>
+            <ul class="project-stack" aria-label="Technology stack" role="list">
+                <li>Next.js</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Node.js</li>
+                <li>PostgreSQL on Supabase</li>
+                <li>Telnyx Voice AI</li>
+                <li>Vercel</li>
+            </ul>
 
             <div class="project__container-images">
                 <div class="project__image project__image-one" data-scroll data-scroll-speed="1">
@@ -69,20 +79,16 @@
 
             <div class="project-details">
                 <section>
-                    <h2>Overview</h2>
-                    <p>A voice assistant that answers the phone for restaurants in real time. It’s built with the OpenAI API and Twilio.</p>
+                    <h2>From call to calendar</h2>
+                    <p>A guest calls to book a table for four at eight. RES checks the restaurant’s opening hours and how many seats are left for that service. It reads back the details and asks for confirmation before adding the reservation to the staff calendar.</p>
                 </section>
                 <section>
-                    <h2>My role</h2>
-                    <p>I built the entire application myself at NetaWebs. I connected Twilio to the OpenAI API, handled callers interrupting mid-sentence and fine-tuned the replies for clarity and cost per call.</p>
+                    <h2>Building the voice assistant</h2>
+                    <p>I built RES from scratch at NetaWebs. I connected Twilio to OpenAI Realtime for the first version, then moved calls, transcription and speech to Telnyx. I tested interruptions, shortened spoken replies and tracked how much each call cost.</p>
                 </section>
                 <section>
-                    <h2>Stack</h2>
-                    <ul class="project-stack" role="list">
-                        <li>OpenAI API</li>
-                        <li>Twilio</li>
-                        <li>Vercel</li>
-                    </ul>
+                    <h2>App and database</h2>
+                    <p>I built the calendar in React and the booking API in Next.js with TypeScript. PostgreSQL on Supabase stores opening hours, capacity and reservations. Supabase Auth identifies staff, and row-level security limits access to the restaurants they manage.</p>
                 </section>
                 <a class="project-action" href="https://aibotcall.vercel.app">Live demo (in Italian)</a>
             </div>
@@ -93,6 +99,6 @@
         </main>
     </div>
 
-    <script src="js/project.js?v=light-mosaic"></script>
+    <script src="js/project.js?v=section-links"></script>
 </body>
 </html>

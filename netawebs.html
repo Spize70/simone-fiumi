@@ -6,17 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NetaWebs Website — Simone Fiumi</title>
     <meta name="author" content="Simone Fiumi">
-    <meta name="description" content="The company website I built for NetaWebs, with service pages and examples of our work.">
+    <meta name="description" content="The NetaWebs site I built with Next.js and React, featuring an interactive Three.js cube and a portfolio of client work.">
 
-    <link rel="stylesheet" href="css/styles.css?v=sf-monogram" />
-    <link rel="stylesheet" href="css/page-transition.css">
+    <link rel="preload" href="fonts/hurricane.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/styles.css?v=mono-transition" />
+    <link rel="stylesheet" href="css/page-transition.css?v=mono-transition">
     <script src="js/page-transition.js"></script>
-    <link rel="stylesheet" href="css/text-reveal.css">
-    <script defer src="js/text-reveal.js"></script>
+    <link rel="stylesheet" href="css/text-reveal.css?v=on-entry">
+    <script src="js/text-reveal.js?v=on-entry"></script>
 
     <link rel="stylesheet" href="vendor/locomotive-scroll.min.css">
     <script src="vendor/locomotive-scroll.min.js"></script>
-    <link rel="stylesheet" href="css/project.css?v=light-mosaic">
+    <link rel="stylesheet" href="css/project.css?v=project-details">
 </head>
 
 <body id="js-scroll" class="project-page project-netawebs">
@@ -43,6 +44,15 @@
             <div class="project__container-subtitle" data-scroll>
                 <p>Company website · NetaWebs</p>
             </div>
+            <ul class="project-stack" aria-label="Technology stack" role="list">
+                <li>Next.js</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>CSS Modules</li>
+                <li>Three.js</li>
+                <li>React Three Fiber</li>
+                <li>Vercel</li>
+            </ul>
 
             <div class="project__container-images">
                 <div class="project__image project__image-one" data-scroll data-scroll-speed="1">
@@ -69,20 +79,16 @@
 
             <div class="project-details">
                 <section>
-                    <h2>Overview</h2>
-                    <p>The website introduces NetaWebs, the IT company I co-founded. Visitors can explore our services and see examples of our work.</p>
+                    <h2>Design and copy</h2>
+                    <p>I built the website for NetaWebs, the IT company I co-founded. I wrote the service pages to explain what we build and put together a portfolio where visitors can explore individual projects.</p>
                 </section>
                 <section>
-                    <h2>My role</h2>
-                    <p>I built the company website and wrote the copy explaining our services.</p>
+                    <h2>Interactive 3D</h2>
+                    <p>I used Three.js and React Three Fiber to turn the service menu into an interactive cube. The page loads the 3D scene separately so visitors can start reading the introduction while the cube loads.</p>
                 </section>
                 <section>
-                    <h2>Stack</h2>
-                    <ul class="project-stack" role="list">
-                        <li>HTML/CSS</li>
-                        <li>JavaScript</li>
-                        <li>Vercel</li>
-                    </ul>
+                    <h2>Page structure</h2>
+                    <p>I built a shared React layout for the service pages. Next.js reads each service’s copy and chapter sequence from TypeScript files, so I can update the content in one place and reuse the layout across the site.</p>
                 </section>
                 <a class="project-action" href="https://netawebs.net">Visit the website</a>
             </div>
@@ -93,6 +99,6 @@
         </main>
     </div>
 
-    <script src="js/project.js?v=light-mosaic"></script>
+    <script src="js/project.js?v=section-links"></script>
 </body>
 </html>

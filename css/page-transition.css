@@ -20,7 +20,7 @@
     mix-blend-mode: normal;
 }
 
-:root { --dissolve-texture: url(../images/dissolve-glyphs.svg) repeat left top / 256px 256px; }
+:root { --dissolve-texture: #1C9FB0 url(../images/dissolve-glyphs.svg?v=transparent) repeat left top / 256px 256px; }
 
 ::view-transition-group(dissolve-band) {
     z-index: 1;

@@ -8,7 +8,6 @@
     svg.setAttribute('aria-hidden', 'true');
     svg.setAttribute('focusable', 'false');
     svg.innerHTML = '<defs><filter id="copy-ink-threshold" x="-50%" y="-50%" width="200%" height="200%"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 255 -140"/></filter></defs>';
-    document.body.append(svg);
 
     // Measure against the real typesetting before inserting any animation spans.
     function measureText(element) {
@@ -83,19 +82,29 @@
 
     const observer = new IntersectionObserver(entries => {
         for (const entry of entries) {
-            if (!entry.isIntersecting) continue;
-            observer.unobserve(entry.target);
-            reveal(entry.target);
+            const element = entry.target;
+            if (!entry.isIntersecting || !element.classList.contains('copy-ink-pending')) continue;
+            observer.unobserve(element);
+            element.classList.remove('copy-ink-pending');
+            reveal(element);
         }
-    }, { rootMargin: '0px 0px -15% 0px' });
-    function observeCopy() {
-        if (motion.matches) return;
-        document.querySelectorAll(
-            'main h1, main h2, main .card-summary, .about__container p:not(.about__contact), ' +
-            '.project__container-subtitle p, .project-details p, .project-stack, .skill-caption p'
-        ).forEach(target => observer.observe(target));
-    }
-    (document.fonts ? document.fonts.ready : Promise.resolve()).then(observeCopy);
+    });
+
+    // Arm the reveal in the head so the first paint can't expose the finished text.
+    const root = document.documentElement;
+    root.classList.add('copy-ink-preparing');
+    document.addEventListener('DOMContentLoaded', () => {
+        if (!motion.matches) {
+            document.body.append(svg);
+            const targets = document.querySelectorAll('main :is(h1, h2, p:not(.about__contact), .project-stack)');
+            for (const target of targets) {
+                if (target.contains(document.activeElement)) continue;
+                target.classList.add('copy-ink-pending');
+                observer.observe(target);
+            }
+        }
+        root.classList.remove('copy-ink-preparing');
+    }, { once: true });
 
     function finishActive() { active.forEach(finish => finish()); }
     let lastWidth = document.documentElement.clientWidth;
@@ -106,8 +115,17 @@
     }, { passive: true });
     window.addEventListener('pagehide', finishActive);
     window.addEventListener('beforeprint', finishActive);
-    motion.addEventListener('change', finishActive);
+    motion.addEventListener('change', () => {
+        observer.disconnect();
+        document.querySelectorAll('.copy-ink-pending').forEach(el => el.classList.remove('copy-ink-pending'));
+        finishActive();
+    });
     document.addEventListener('focusin', event => {
+        const pending = event.target.closest('.copy-ink-pending');
+        if (pending) {
+            observer.unobserve(pending);
+            pending.classList.remove('copy-ink-pending');
+        }
         active.get(event.target.closest('.copy-ink-revealing'))?.();
     });
 })();

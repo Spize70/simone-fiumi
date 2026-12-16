@@ -9,9 +9,9 @@
   position: fixed;
   top: -40px;
   left: -40px;
-  background: radial-gradient(ellipse at 34% 30%, #365377, transparent 56%),
-              radial-gradient(ellipse at 73% 80%, #233d60, transparent 52%),
-              linear-gradient(132deg, #121d30, #1d3352 68%, #101a28);
+  background: radial-gradient(ellipse at 34% 30%, #353535, transparent 56%),
+              radial-gradient(ellipse at 73% 80%, #232323, transparent 52%),
+              linear-gradient(132deg, #111, #1d1d1d 68%, #0c0c0c);
 }
 
 .about__container {
